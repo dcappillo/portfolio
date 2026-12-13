@@ -6,14 +6,14 @@
 <title>Derek Cappillo | Researcher. Data Analyst. Evaluator. Builder.</title>
 <meta name="description" content="Derek Cappillo: mathematician, program evaluator and data analyst in Fallston, MD. Fifteen years across NASA program evaluation, mathematics and curriculum design, plus shipped data pipelines, apps and an AI agent system.">
 <meta name="author" content="Derek Cappillo">
-<meta name="theme-color" content="#0b0a12">
+<meta name="theme-color" content="#080c14">
 <link rel="canonical" href="https://derekcappillo.netlify.app/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://derekcappillo.netlify.app/">
 <meta property="og:title" content="Derek Cappillo | Researcher. Data Analyst. Evaluator. Builder.">
 <meta property="og:description" content="I find out why the numbers came out the way they did. Then I build the tool that finds out faster.">
 <meta name="twitter:card" content="summary">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0a12'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-size='30' font-weight='700' fill='%23b8a2ff'%3EDC%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23080c14'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-size='30' font-weight='700' fill='%237cc8ff'%3EDC%3C/text%3E%3C/svg%3E">
 
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B8BK2KGKX6"></script>
@@ -44,18 +44,18 @@
 
 <style>
   :root {
-    --bg: #0b0a12;
-    --bg-2: #100e1a;
-    --surface: #15121f;
-    --surface-2: #1c1829;
-    --border: #2a2440;
-    --border-hi: #3d3560;
-    --text: #ece9f6;
-    --text-dim: #aaa4c2;
-    --text-muted: #8a83a3;
-    --accent: #b8a2ff;
-    --accent-2: #8f73f0;
-    --accent-dim: rgba(184,162,255,0.10);
+    --bg: #080c14;
+    --bg-2: #0c1220;
+    --surface: #111a2a;
+    --surface-2: #172236;
+    --border: #22304a;
+    --border-hi: #34507a;
+    --text: #e9f0fa;
+    --text-dim: #a6b4c8;
+    --text-muted: #8090a8;
+    --accent: #7cc8ff;
+    --accent-2: #3d9be9;
+    --accent-dim: rgba(124,200,255,0.10);
     --silver: #cfd0dc;
     --gold: #f2c46d;
     --green: #7fd6a3;
@@ -100,7 +100,7 @@
     transition: background .3s, border-color .3s;
     border-bottom: 1px solid transparent;
   }
-  .nav.scrolled { background: rgba(11,10,18,0.82); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-color: var(--border); }
+  .nav.scrolled { background: rgba(8,12,20,0.82); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-color: var(--border); }
   .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 68px; }
   .logo {
     display: flex; align-items: center; gap: 10px; text-decoration: none;
@@ -133,15 +133,15 @@
   .hero::before {
     content: ''; position: absolute; inset: 0; pointer-events: none;
     background-image:
-      linear-gradient(rgba(184,162,255,0.05) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(184,162,255,0.05) 1px, transparent 1px);
+      linear-gradient(rgba(124,200,255,0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(124,200,255,0.05) 1px, transparent 1px);
     background-size: 56px 56px;
     -webkit-mask-image: radial-gradient(ellipse 80% 70% at 60% 40%, #000 30%, transparent 75%);
             mask-image: radial-gradient(ellipse 80% 70% at 60% 40%, #000 30%, transparent 75%);
   }
   .glow { position: absolute; border-radius: 50%; filter: blur(90px); pointer-events: none; }
-  .glow.one { width: 520px; height: 520px; background: #5b3fd1; top: -140px; right: -120px; opacity: .35; animation: drift 18s ease-in-out infinite alternate; }
-  .glow.two { width: 380px; height: 380px; background: #b8a2ff; bottom: -160px; left: -120px; opacity: .14; animation: drift 22s ease-in-out infinite alternate-reverse; }
+  .glow.one { width: 520px; height: 520px; background: #1e6fc8; top: -140px; right: -120px; opacity: .35; animation: drift 18s ease-in-out infinite alternate; }
+  .glow.two { width: 380px; height: 380px; background: #7cc8ff; bottom: -160px; left: -120px; opacity: .14; animation: drift 22s ease-in-out infinite alternate-reverse; }
   @keyframes drift { to { transform: translate(-40px, 30px) scale(1.08); } }
 
   .hero-grid { position: relative; display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 56px; align-items: center; }
@@ -177,14 +177,14 @@
   .open-to b { font-family: var(--mono); font-weight: 400; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--text-muted); margin-right: 4px; }
   .chip {
     font-family: var(--mono); font-size: 12px; color: var(--text-dim);
-    border: 1px solid var(--border); background: rgba(21,18,31,.7); border-radius: 999px; padding: 4px 11px;
+    border: 1px solid var(--border); background: rgba(17,26,42,.7); border-radius: 999px; padding: 4px 11px;
   }
 
   /* Terminal */
   .terminal {
     background: var(--surface);
     border: 1px solid var(--border-hi); border-radius: 14px; overflow: hidden;
-    box-shadow: 0 30px 80px -20px rgba(91,63,209,.35), 0 0 0 1px rgba(184,162,255,.04) inset;
+    box-shadow: 0 30px 80px -20px rgba(30,111,200,.35), 0 0 0 1px rgba(124,200,255,.04) inset;
     font-family: var(--mono); font-size: 13px; line-height: 1.75;
   }
   .term-bar { display: flex; align-items: center; gap: 7px; padding: 12px 16px; border-bottom: 1px solid var(--border); background: var(--bg-2); }
@@ -249,7 +249,7 @@
   /* Case studies */
   .case-feature {
     display: grid; grid-template-columns: 1.25fr 1fr; gap: 40px;
-    background: radial-gradient(120% 140% at 100% 0%, rgba(143,115,240,.14), transparent 55%), var(--surface);
+    background: radial-gradient(120% 140% at 100% 0%, rgba(61,155,233,.14), transparent 55%), var(--surface);
     border: 1px solid var(--border-hi); border-radius: 16px; padding: 44px; margin-bottom: 20px;
   }
   .kicker { font-family: var(--mono); font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--accent); margin-bottom: 14px; }
@@ -296,7 +296,7 @@
   .build.wide { grid-column: span 3; }
   .build.hero-build {
     grid-column: 1 / -1; display: grid; grid-template-columns: 1.3fr 1fr; gap: 40px;
-    background: radial-gradient(120% 140% at 0% 0%, rgba(143,115,240,.16), transparent 55%), var(--surface);
+    background: radial-gradient(120% 140% at 0% 0%, rgba(61,155,233,.16), transparent 55%), var(--surface);
     border-color: var(--border-hi); padding: 40px;
   }
   .build.is-hidden { display: none; }
@@ -309,12 +309,20 @@
   .build .one-liner { font-family: var(--serif); font-style: italic; color: var(--accent); font-size: 16px; margin-bottom: 12px; }
   .build p + p { margin-top: 12px; }
   .links { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 18px; }
+  .links { position: relative; z-index: 2; gap: 10px; }
   .links a {
     display: inline-flex; align-items: center; gap: 6px; text-decoration: none;
-    font-family: var(--mono); font-size: 12px; color: var(--text); border-bottom: 1px solid var(--border-hi); padding-bottom: 2px;
-    transition: color .2s, border-color .2s;
+    font-family: var(--mono); font-size: 12px; color: var(--text);
+    border: 1px solid var(--border-hi); background: var(--bg-2); border-radius: 999px; padding: 6px 13px;
+    transition: color .2s, border-color .2s, background .2s;
   }
-  .links a:hover { color: var(--accent); border-color: var(--accent); }
+  .links a:hover { color: var(--bg); background: var(--accent); border-color: var(--accent); }
+  .build h3 a.tile-link { color: inherit; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; transition: color .2s; }
+  .build h3 a.tile-link::after { content: ''; position: absolute; inset: 0; z-index: 1; border-radius: inherit; }
+  .build h3 a.tile-link .h-arrow { width: 14px; height: 14px; flex: none; color: var(--accent); opacity: .7; transition: transform .2s, opacity .2s; }
+  .build:hover h3 a.tile-link { color: var(--accent); }
+  .build:hover h3 a.tile-link .h-arrow { opacity: 1; transform: translate(2px, -2px); }
+  .build { cursor: pointer; }
   .links a svg { width: 12px; height: 12px; }
 
   .stat-stack { display: grid; gap: 12px; align-content: center; }
@@ -387,7 +395,7 @@
 
   /* Contact */
   .contact { position: relative; padding: 140px 0; text-align: center; overflow: hidden; border-top: 1px solid var(--border); }
-  .glow.three { width: 600px; height: 600px; background: #5b3fd1; left: 50%; top: 50%; transform: translate(-50%, -50%); opacity: .22; }
+  .glow.three { width: 600px; height: 600px; background: #1e6fc8; left: 50%; top: 50%; transform: translate(-50%, -50%); opacity: .22; }
   .contact-inner { position: relative; max-width: 760px; margin: 0 auto; }
   .contact h2 { font-family: var(--serif); font-weight: 800; font-size: clamp(40px, 6vw, 76px); line-height: 1; letter-spacing: -1.5px; margin-bottom: 22px; }
   .contact h2 em { font-style: italic; font-weight: 600; color: var(--accent); }
@@ -423,13 +431,13 @@
     .menu-btn { display: block; }
     .nav-links {
       position: fixed; top: 68px; left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 0;
-      background: rgba(11,10,18,0.97); border-bottom: 1px solid var(--border); padding: 10px 16px 18px;
+      background: rgba(8,12,20,0.97); border-bottom: 1px solid var(--border); padding: 10px 16px 18px;
       transform: translateY(-130%); transition: transform .3s ease; visibility: hidden;
     }
     .nav-links.open { transform: none; visibility: visible; }
     .nav-links a { padding: 14px 12px; border-radius: 8px; font-size: 16px; }
     .nav-links a.nav-cta { margin: 8px 0 0; text-align: center; }
-    .nav.menu-open { background: rgba(11,10,18,0.97); }
+    .nav.menu-open { background: rgba(8,12,20,0.97); }
     .hero { padding: 108px 0 72px; min-height: auto; }
     .term-body { min-height: 0; font-size: 11.5px; }
     .proof-grid { grid-template-columns: 1fr 1fr; }
@@ -465,7 +473,7 @@
     .proof, .card, .lane, .case-feature, .build, .panel, .tool-group, .bench-item, .chart-card, .stat-row, .note { background: #f6f5fa !important; border-color: #ddd !important; break-inside: avoid; }
     .build.is-hidden { display: flex !important; }
     h1.name, h2.title, .lede, .card h3, .lane h3, .role h3, .contact h2 { color: #1a1a1a; }
-    h1.name em, h2.title em, .label, .kicker, .lede em, .contact h2 em, .role .org, .one-liner { color: #5b33b8 !important; }
+    h1.name em, h2.title em, .label, .kicker, .lede em, .contact h2 em, .role .org, .one-liner { color: #1a5f9e !important; }
     p, li, .hero-sub, .section-intro, .proof-label { color: #333 !important; }
     .proof-num, .stat-row .v, .bar-meta strong, .mini-stats strong { color: #1a1a1a !important; }
   }
@@ -672,7 +680,7 @@
       <article class="card build hero-build reveal" data-cat="data">
         <div>
           <div class="build-top"><p class="kicker">AI systems · 2026</p><span class="status">Live diagram</span></div>
-          <h3>Olympus: an AI agent team that has to show its work</h3>
+          <h3><a class="tile-link" href="https://cappillolympus.netlify.app/" target="_blank" rel="noopener">Olympus: an AI agent team that has to show its work<svg class="h-arrow" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 2h6v6M10 2L3 9"/></svg></a></h3>
           <p class="one-liner">My own JARVIS, with one house rule: no evidence, no pass.</p>
           <p>My personal assistant, Hermes, gets every task first and sorts it by size. Quick questions get a straight answer. Bigger jobs go to Ares, who runs them through twelve specialist "hats" named after Greek gods, each with one job. Every step goes into an append-only log, because the log is the truth. No hat is allowed to check work made on its own engine, and every seat has a backup model.</p>
           <p>There's a mode that keeps everything on local models on my own machine, and a cheap mode for when the budget says so. Secrets stay masked, private data stays local, and nothing touches drivers or the operating system.</p>
@@ -680,7 +688,7 @@
             <span>Hermes · takes the task</span><span class="arrow">→</span><span>Ares · runs the job</span><span class="arrow">→</span><span>12 hats · one job each</span><span class="arrow">→</span><span>Log · the truth</span><span class="arrow">→</span><span>Derek · final call</span>
           </div>
           <div class="links">
-            <a href="https://cappillolympus.netlify.app/" target="_blank" rel="noopener">Explore the interactive diagram <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 2h6v6M10 2L3 9"/></svg></a>
+            <a href="https://cappillolympus.netlify.app/" target="_blank" rel="noopener">Try it <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 2h6v6M10 2L3 9"/></svg></a>
           </div>
         </div>
         <div class="stat-stack">
@@ -694,7 +702,7 @@
       <!-- Capjobs -->
       <article class="card build wide reveal" data-cat="data">
         <div class="build-top"><p class="kicker">Data pipeline · Python</p><span class="status code">Open source</span></div>
-        <h3>Capjobs</h3>
+        <h3><a class="tile-link" href="https://github.com/dcappillo/Capjobs" target="_blank" rel="noopener">Capjobs<svg class="h-arrow" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 2h6v6M10 2L3 9"/></svg></a></h3>
         <p class="one-liner">A job search, treated as a data problem.</p>
         <p>Job boards are built to keep you scrolling. I wanted a ranked list. Capjobs pulls listings from the Adzuna and USAJobs APIs, runs four searches per keyword, drops exclusions and duplicates, flags anything that needs an active clearance or depends on a contract award, scores what's left against weighted keywords, and writes one sorted CSV. Its sibling, Capbids, does the same every day for federal contract and grant opportunities on SAM.gov and Grants.gov.</p>
         <div class="mini-stats"><div><strong>2</strong>public APIs</div><div><strong>4</strong>searches per keyword</div><div><strong>1</strong>ranked, flagged CSV</div></div>
@@ -705,7 +713,7 @@
       <!-- 4rdle -->
       <article class="card build wide reveal" data-cat="data games">
         <div class="build-top"><p class="kicker">Combinatorics · JavaScript, Python</p><span class="status">Live</span></div>
-        <h3>4rdle</h3>
+        <h3><a class="tile-link" href="https://4rdle.netlify.app/" target="_blank" rel="noopener">4rdle<svg class="h-arrow" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 2h6v6M10 2L3 9"/></svg></a></h3>
         <p class="one-liner">Which four-word Wordle opener is the best one?</p>
         <p>It started as a question about my own opener. The browser tool turns every word into a 26-bit mask, builds a compatibility graph and runs the search across Web Workers, one per CPU core in turbo mode. Then a Python optimizer scores openers against the 2,315 Wordle answers. Letter coverage turned out to be a blunt instrument: 1,247 sets tie for the top score. Counting letters that land in the right spot breaks the tie. My own opener ranks 1,172 of 1,247. I play it anyway.</p>
         <div class="mini-stats"><div><strong>25,456,119</strong>four-word sets</div><div><strong>1,247</strong>tied on coverage</div><div><strong>1,172</strong>my opener's rank</div></div>
@@ -719,7 +727,7 @@
       <!-- CapFootball -->
       <article class="card build wide reveal" data-cat="games">
         <div class="build-top"><p class="kicker">Simulation · JavaScript</p><span class="status">Live</span></div>
-        <h3>CapFootball</h3>
+        <h3><a class="tile-link" href="https://capfootballsim.netlify.app/" target="_blank" rel="noopener">CapFootball<svg class="h-arrow" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 2h6v6M10 2L3 9"/></svg></a></h3>
         <p class="one-liner">A 32-team football GM sim, rebuilt and tested.</p>
         <p>It started as one file of about 19,000 lines, because that's how these things always start. I split it into 71 source files with a build step and a headless test suite that plays seasons from a fixed seed, so the same league comes out every time and a change that breaks the game fails the build on every push. Then I played it like someone trying to break it, and found $1 contracts, signings that skipped the salary cap, players aging twice a year, and an offseason bug that quietly deleted players. All fixed, along with the crash known around here as Black Monday. A balance test now plays ten seasons and fails if ratings drift.</p>
         <div class="mini-stats"><div><strong>1 → 71</strong>source files</div><div><strong>10</strong>seasons per balance test</div><div><strong>32</strong>teams</div></div>
@@ -733,7 +741,7 @@
       <!-- Fantasy Draft -->
       <article class="card build wide reveal" data-cat="data">
         <div class="build-top"><p class="kicker">Analytics tool · JavaScript</p><span class="status">Live</span></div>
-        <h3>Fantasy Draft Companion</h3>
+        <h3><a class="tile-link" href="https://fantasydraftcompanion.netlify.app/" target="_blank" rel="noopener">Fantasy Draft Companion<svg class="h-arrow" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 2h6v6M10 2L3 9"/></svg></a></h3>
         <p class="one-liner">Consensus rankings, scored the way my league scores.</p>
         <p>I wanted a draft board built on more than one site's opinion. It averages projections from ESPN, Yahoo and FantasyPros (plus Razzball for defensive players), re-scores them with your league's own settings, and adjusts for positional scarcity, dynasty age and team needs. Then it runs the snake draft with you, undo button included. It all runs in one file in the browser, with no server and nothing sent anywhere.</p>
         <div class="mini-stats"><div><strong>4</strong>projection sources</div><div><strong>3</strong>draft adjustments</div><div><strong>0</strong>network calls</div></div>
@@ -744,7 +752,7 @@
       <!-- Cap Tunes -->
       <article class="card build reveal" data-cat="apps">
         <div class="build-top"><p class="kicker">Android · Kotlin</p><span class="status code">Open source</span></div>
-        <h3>Cap Tunes</h3>
+        <h3><a class="tile-link" href="https://github.com/dcappillo/CapTunes" target="_blank" rel="noopener">Cap Tunes<svg class="h-arrow" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 2h6v6M10 2L3 9"/></svg></a></h3>
         <p class="one-liner">A streaming-style player for music I own.</p>
         <p>Plays songs from the phone or a self-hosted Navidrome server. Smart mixes learn from what you finish, skip and dislike, lyrics sync line by line, and a yearly Wrapped comes from listening history kept on the phone. Sign-in tokens are encrypted with the Android Keystore. No accounts, analytics or ads.</p>
         <div class="tags"><span class="tag">Kotlin</span><span class="tag">Jetpack Compose</span><span class="tag">Media3</span></div>
@@ -754,7 +762,7 @@
       <!-- Cap Flix -->
       <article class="card build reveal" data-cat="apps">
         <div class="build-top"><p class="kicker">Android · Kotlin</p><span class="status code">Open source</span></div>
-        <h3>Cap Flix</h3>
+        <h3><a class="tile-link" href="https://github.com/dcappillo/cap-flix" target="_blank" rel="noopener">Cap Flix<svg class="h-arrow" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 2h6v6M10 2L3 9"/></svg></a></h3>
         <p class="one-liner">A streaming app for movies I own.</p>
         <p>An Android client for a personal Jellyfin server, reached privately over Tailscale, with libVLC handling playback. Skip Intro and picture-in-picture included, because a home server should feel like the real thing.</p>
         <div class="tags"><span class="tag">Kotlin</span><span class="tag">Jellyfin</span><span class="tag">libVLC</span><span class="tag">Tailscale</span></div>
@@ -764,7 +772,7 @@
       <!-- Baltiword -->
       <article class="card build reveal" data-cat="games">
         <div class="build-top"><p class="kicker">Daily word game · React</p><span class="status">Live</span></div>
-        <h3>Baltiword</h3>
+        <h3><a class="tile-link" href="https://baltiword.netlify.app/" target="_blank" rel="noopener">Baltiword<svg class="h-arrow" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 2h6v6M10 2L3 9"/></svg></a></h3>
         <p class="one-liner">A daily word game raised on Old Bay.</p>
         <p>A daily puzzle where every answer is Baltimore: neighborhoods, landmarks, food and sports. The date picks the puzzle, so everyone gets the same word with no server. Guesses check against a 19,000-word dictionary, with hints, a colorblind mode, and a tip jar in place of ads.</p>
         <div class="tags"><span class="tag">React</span><span class="tag">Vite</span><span class="tag">Product design</span></div>
