@@ -3,7 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Derek Cappillo | Researcher. Problem Solver. Educator. Builder.</title>
+<title>Derek Cappillo | Researcher. Data Analyst. Evaluator. Builder.</title>
+<meta name="description" content="Derek Cappillo: mathematician, program evaluator and data analyst in Fallston, MD. Fifteen years across NASA program evaluation, mathematics and curriculum design, plus shipped data pipelines, apps and an AI agent system.">
+<meta name="author" content="Derek Cappillo">
+<meta name="theme-color" content="#080c14">
+<link rel="canonical" href="https://derekcappillo.netlify.app/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://derekcappillo.netlify.app/">
+<meta property="og:title" content="Derek Cappillo | Researcher. Data Analyst. Evaluator. Builder.">
+<meta property="og:description" content="I find out why the numbers came out the way they did. Then I build the tool that finds out faster.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23080c14'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-size='30' font-weight='700' fill='%237cc8ff'%3EDC%3C/text%3E%3C/svg%3E">
+
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B8BK2KGKX6"></script>
 <script>
@@ -12,985 +23,1120 @@
   gtag('js', new Date());
   gtag('config', 'G-B8BK2KGKX6');
 </script>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Fraunces:ital,wght@0,300;0,600;0,900;1,300;1,600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;0,9..144,800;1,9..144,400;1,9..144,600&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Derek Cappillo",
+  "url": "https://derekcappillo.netlify.app/",
+  "jobTitle": "Researcher, Data Analyst and Program Evaluator",
+  "address": { "@type": "PostalAddress", "addressLocality": "Fallston", "addressRegion": "MD", "addressCountry": "US" },
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "Kent State University" },
+  "knowsAbout": ["Program evaluation", "Statistics", "Mixed-methods research", "Python", "Data pipelines", "Curriculum design"],
+  "sameAs": ["https://www.linkedin.com/in/derek-cappillo-66a445109", "https://github.com/dcappillo"]
+}
+</script>
+
 <style>
   :root {
-    --bg: #0d0b14;
-    --surface: #141020;
-    --surface2: #1c1728;
-    --border: #2d2540;
-    --text: #e4e0f0;
-    --text-muted: #6b6480;
-    --text-dim: #9b96b0;
-    --accent: #a98fd4;
-    --accent-dim: rgba(169,143,212,0.12);
-    --accent-glow: rgba(169,143,212,0.06);
-    --red: #c85a5a;
-    --green: #6aaa7a;
-    --radius: 4px;
+    --bg: #080c14;
+    --bg-2: #0c1220;
+    --surface: #111a2a;
+    --surface-2: #172236;
+    --border: #22304a;
+    --border-hi: #34507a;
+    --text: #e9f0fa;
+    --text-dim: #a6b4c8;
+    --text-muted: #8090a8;
+    --accent: #7cc8ff;
+    --accent-2: #3d9be9;
+    --accent-dim: rgba(124,200,255,0.10);
+    --silver: #cfd0dc;
+    --gold: #f2c46d;
+    --green: #7fd6a3;
+    --red: #e07a7a;
+    --radius: 10px;
+    --radius-sm: 6px;
+    --max: 1160px;
+    --serif: 'Fraunces', Georgia, serif;
+    --sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+    --mono: 'DM Mono', ui-monospace, Menlo, monospace;
   }
 
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-
-  html { scroll-behavior: smooth; }
-
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; scroll-padding-top: 84px; }
   body {
     background: var(--bg);
     color: var(--text);
-    font-family: 'DM Sans', sans-serif;
-    font-weight: 300;
-    line-height: 1.7;
-    overflow-x: hidden;
-  }
-
-  body::before {
-    content: '';
-    position: fixed;
-    inset: 0;
-    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
-    pointer-events: none;
-    z-index: 1000;
-    opacity: 0.4;
-  }
-
-  nav {
-    position: fixed;
-    top: 0;
-    left: 0;
-    right: 0;
-    z-index: 100;
-    padding: 20px 48px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    border-bottom: 1px solid transparent;
-    transition: all 0.3s;
-    background: rgba(13,11,20,0.85);
-    backdrop-filter: blur(12px);
-  }
-
-  .nav-logo {
-    font-family: 'DM Mono', monospace;
-    font-size: 12px;
-    color: var(--accent);
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    text-decoration: none;
-  }
-
-  .hero {
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    padding: 120px 48px 80px;
-    position: relative;
-    overflow: hidden;
-  }
-
-  .hero::after {
-    content: '';
-    position: absolute;
-    top: -200px;
-    right: -200px;
-    width: 600px;
-    height: 600px;
-    background: radial-gradient(circle, rgba(169,143,212,0.04) 0%, transparent 70%);
-    pointer-events: none;
-  }
-
-  .hero-tag {
-    font-family: 'DM Mono', monospace;
-    font-size: 11px;
-    color: var(--accent);
-    letter-spacing: 3px;
-    text-transform: uppercase;
-    margin-bottom: 24px;
-    opacity: 0;
-    animation: fadeUp 0.8s ease 0.2s forwards;
-  }
-
-  .hero-name {
-    font-family: 'Fraunces', serif;
-    font-size: clamp(52px, 8vw, 96px);
-    font-weight: 900;
-    line-height: 0.95;
-    color: var(--text);
-    margin-bottom: 24px;
-    opacity: 0;
-    animation: fadeUp 0.8s ease 0.4s forwards;
-  }
-
-  .hero-name em {
-    font-style: italic;
-    color: var(--accent);
-  }
-
-  .hero-subtitle {
-    font-family: 'Fraunces', serif;
-    font-size: clamp(16px, 2.5vw, 22px);
-    font-weight: 300;
-    font-style: italic;
-    color: var(--text-dim);
-    max-width: 600px;
-    margin-bottom: 48px;
-    opacity: 0;
-    animation: fadeUp 0.8s ease 0.6s forwards;
-  }
-
-  .hero-disclaimer {
-    font-family: 'DM Mono', monospace;
-    font-size: 11px;
-    color: var(--text-muted);
-    border-left: 2px solid var(--border);
-    padding-left: 16px;
-    max-width: 480px;
-    line-height: 1.8;
-    opacity: 0;
-    animation: fadeUp 0.8s ease 0.8s forwards;
-  }
-
-  .hero-disclaimer span { color: var(--accent); }
-
-  .hero-scroll {
-    position: absolute;
-    bottom: 40px;
-    left: 48px;
-    font-family: 'DM Mono', monospace;
-    font-size: 10px;
-    color: var(--text-muted);
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    opacity: 0;
-    animation: fadeUp 0.8s ease 1.2s forwards;
-  }
-
-  .hero-scroll::after {
-    content: '';
-    display: block;
-    width: 40px;
-    height: 1px;
-    background: var(--text-muted);
-  }
-
-  section {
-    padding: 100px 48px;
-    max-width: 1100px;
-    margin: 0 auto;
-  }
-
-  .section-label {
-    font-family: 'DM Mono', monospace;
-    font-size: 10px;
-    color: var(--accent);
-    letter-spacing: 3px;
-    text-transform: uppercase;
-    margin-bottom: 48px;
-    display: flex;
-    align-items: center;
-    gap: 16px;
-  }
-
-  .section-label::after {
-    content: '';
-    flex: 1;
-    height: 1px;
-    background: var(--border);
-    max-width: 200px;
-  }
-
-  .about-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 64px;
-    align-items: start;
-  }
-
-  .about-text h2 {
-    font-family: 'Fraunces', serif;
-    font-size: clamp(28px, 4vw, 42px);
-    font-weight: 600;
-    line-height: 1.2;
-    margin-bottom: 24px;
-    color: var(--text);
-  }
-
-  .about-text h2 em {
-    font-style: italic;
-    color: var(--accent);
-  }
-
-  .about-text p {
-    color: var(--text-dim);
-    font-size: 15px;
-    margin-bottom: 16px;
-    line-height: 1.8;
-  }
-
-  .about-stats {
-    display: flex;
-    flex-direction: column;
-    gap: 24px;
-  }
-
-  .stat-card {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    padding: 24px;
-    position: relative;
-    overflow: hidden;
-    transition: border-color 0.2s;
-  }
-
-  .stat-card:hover { border-color: var(--accent); }
-
-  .stat-card::before {
-    content: '';
-    position: absolute;
-    top: 0; left: 0; right: 0;
-    height: 2px;
-    background: var(--accent);
-    opacity: 0;
-    transition: opacity 0.2s;
-  }
-
-  .stat-card:hover::before { opacity: 1; }
-
-  .stat-number {
-    font-family: 'Fraunces', serif;
-    font-size: 42px;
-    font-weight: 900;
-    color: var(--accent);
-    line-height: 1;
-    margin-bottom: 8px;
-  }
-
-  .stat-label {
-    font-family: 'DM Mono', monospace;
-    font-size: 11px;
-    color: var(--text-muted);
-    letter-spacing: 1px;
-    text-transform: uppercase;
-  }
-
-  .work-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 24px;
-  }
-
-  .work-card {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    padding: 32px;
-    transition: all 0.25s;
-    position: relative;
-    overflow: hidden;
-    text-decoration: none;
-    display: block;
-  }
-
-  .work-card:hover {
-    border-color: var(--accent);
-    background: var(--surface2);
-    transform: translateY(-2px);
-  }
-
-  .work-card-tag {
-    font-family: 'DM Mono', monospace;
-    font-size: 10px;
-    color: var(--accent);
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    margin-bottom: 16px;
-  }
-
-  .work-card h3 {
-    font-family: 'Fraunces', serif;
-    font-size: 20px;
-    font-weight: 600;
-    color: var(--text);
-    margin-bottom: 12px;
-    line-height: 1.3;
-  }
-
-  .work-card p {
-    font-size: 13px;
-    color: var(--text-dim);
-    line-height: 1.7;
-    margin-bottom: 20px;
-  }
-
-  .work-card-meta {
-    display: flex;
-    gap: 8px;
-    flex-wrap: wrap;
-  }
-
-  .tag {
-    font-family: 'DM Mono', monospace;
-    font-size: 10px;
-    color: var(--text-muted);
-    background: var(--surface2);
-    border: 1px solid var(--border);
-    border-radius: 2px;
-    padding: 3px 8px;
-    letter-spacing: 0.5px;
-  }
-
-  .work-card-featured {
-    grid-column: 1 / -1;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 32px;
-    align-items: center;
-  }
-
-  .work-card-featured .outcome-box {
-    background: var(--accent-dim);
-    border: 1px solid rgba(169,143,212,0.2);
-    border-radius: var(--radius);
-    padding: 24px;
-  }
-
-  .outcome-row {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 10px 0;
-    border-bottom: 1px solid var(--border);
-    font-size: 13px;
-  }
-
-  .outcome-row:last-child { border-bottom: none; }
-  .outcome-row .label { color: var(--text-muted); font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: 1px; text-transform: uppercase; }
-  .outcome-row .value { font-family: 'Fraunces', serif; font-size: 22px; font-weight: 600; color: var(--accent); }
-  .outcome-row .value.good { color: var(--green); }
-  .outcome-row .value.bad { color: var(--red); }
-
-  .builds-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 16px;
-  }
-
-  .build-card {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    padding: 20px;
-    transition: border-color 0.2s;
-  }
-
-  .build-card:hover { border-color: var(--accent); }
-
-  .build-icon {
-    font-size: 24px;
-    margin-bottom: 12px;
-  }
-
-  .build-card h4 {
-    font-family: 'Fraunces', serif;
-    font-size: 15px;
-    font-weight: 600;
-    color: var(--text);
-    margin-bottom: 8px;
-  }
-
-  .build-card p {
-    font-size: 12px;
-    color: var(--text-muted);
-    line-height: 1.6;
-  }
-
-  .contact-section {
-    text-align: center;
-    padding: 100px 48px;
-    border-top: 1px solid var(--border);
-  }
-
-  .contact-section h2 {
-    font-family: 'Fraunces', serif;
-    font-size: clamp(32px, 5vw, 56px);
-    font-weight: 900;
-    color: var(--text);
-    margin-bottom: 16px;
-  }
-
-  .contact-section h2 em {
-    font-style: italic;
-    color: var(--accent);
-  }
-
-  .contact-section p {
-    color: var(--text-muted);
-    font-size: 14px;
-    margin-bottom: 40px;
-    font-family: 'DM Mono', monospace;
-  }
-
-  .contact-links {
-    display: flex;
-    gap: 16px;
-    justify-content: center;
-    flex-wrap: wrap;
-  }
-
-  .contact-link {
-    font-family: 'DM Mono', monospace;
-    font-size: 12px;
-    color: var(--text);
-    text-decoration: none;
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    padding: 12px 24px;
-    letter-spacing: 1px;
-    transition: all 0.2s;
-  }
-
-  .contact-link:hover {
-    border-color: var(--accent);
-    color: var(--accent);
-  }
-
-  .contact-link.primary {
-    background: var(--accent);
-    border-color: var(--accent);
-    color: var(--bg);
-    font-weight: 500;
-  }
-
-  .contact-link.primary:hover {
-    background: transparent;
-    color: var(--accent);
-  }
-
-  footer {
-    padding: 24px 48px;
-    border-top: 1px solid var(--border);
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-  }
-
-  footer p {
-    font-family: 'DM Mono', monospace;
-    font-size: 10px;
-    color: var(--text-muted);
-    letter-spacing: 1px;
-  }
-
-  footer .footer-note {
-    font-family: 'DM Mono', monospace;
-    font-size: 10px;
-    color: var(--text-muted);
-    font-style: italic;
-  }
-
-  @keyframes fadeUp {
-    from { opacity: 0; transform: translateY(20px); }
-    to { opacity: 1; transform: translateY(0); }
-  }
-
-  .reveal {
-    opacity: 0;
-    transform: translateY(24px);
-    transition: opacity 0.7s ease, transform 0.7s ease;
-  }
-
-  .reveal.visible {
-    opacity: 1;
-    transform: translateY(0);
-  }
-
-  @media (max-width: 768px) {
-    nav { padding: 16px 24px; }
-    .hero { padding: 100px 24px 60px; }
-    section { padding: 60px 24px; }
-    .about-grid { grid-template-columns: 1fr; gap: 40px; }
-    .work-grid { grid-template-columns: 1fr; }
-    .work-card-featured { grid-template-columns: 1fr; }
-    .builds-grid { grid-template-columns: 1fr 1fr; }
-    .contact-section { padding: 60px 24px; }
-    footer { flex-direction: column; gap: 8px; text-align: center; }
-  }
-
-  @media print {
-    body::before { display: none; }
-    nav { display: none; }
-    .hero-scroll { display: none; }
-    .hero { min-height: 0 !important; height: auto !important; padding: 20px 32px 20px; }
-    section { padding: 32px; }
-    .contact-section { padding: 32px; }
-    footer { display: none; }
-    .reveal { opacity: 1; transform: none; }
-    .work-card:hover { transform: none; }
-    * { animation: none !important; transition: none !important; }
-    body { background: white; color: #1a1a1a; }
-    .stat-card, .work-card, .build-card, .skill-group { background: #f5f5f5; border-color: #ddd; }
-    .outcome-box { background: #f0f0f0; border-color: #ccc; }
-    .about-text p, .work-card p, .build-card p { color: #333; }
-    .stat-label, .work-card-tag, .section-label, .hero-tag, .hero-disclaimer, .build-card p { color: #555; }
-    .stat-number, .hero-name em, .about-text h2 em, .contact-section h2 em { color: #6633aa; }
-    .work-card h3, .build-card h4, .about-text h2 { color: #1a1a1a; }
-    nav, .hero-scroll { display: none; }
-    .work-card-featured { grid-template-columns: 1fr 1fr; }
-    .about-grid { grid-template-columns: 1fr 1fr; }
-    .builds-grid { grid-template-columns: repeat(3, 1fr); }
-    .outcome-row .value.good { color: #2a7a4a; }
-    .outcome-row .value.bad { color: #aa3333; }
-    .outcome-row .label { color: #666; }
-    .tag { background: #eee; border-color: #ccc; color: #555; }
-    .nav-logo { color: #6633aa; }
-    a { color: #6633aa; }
-  }
-
-  .skills-grid-section {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 24px;
-  }
-
-  .skill-block {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    padding: 24px;
-    transition: border-color 0.2s;
-  }
-
-  .skill-block:hover { border-color: var(--accent); }
-
-  .skill-block h4 {
-    font-family: "Fraunces", serif;
+    font-family: var(--sans);
     font-size: 16px;
-    font-weight: 600;
-    color: var(--accent);
-    margin-bottom: 12px;
+    font-weight: 400;
+    line-height: 1.65;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+  img, svg { display: block; max-width: 100%; }
+  a { color: inherit; }
+  ::selection { background: var(--accent); color: var(--bg); }
+
+  .skip-link {
+    position: absolute; left: 16px; top: -60px; z-index: 300;
+    background: var(--accent); color: var(--bg); padding: 10px 16px; border-radius: var(--radius-sm);
+    font-family: var(--mono); font-size: 13px; text-decoration: none; transition: top .2s;
+  }
+  .skip-link:focus { top: 16px; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+
+  .wrap { width: 100%; max-width: var(--max); margin: 0 auto; padding: 0 32px; }
+
+  /* ---------- Nav ---------- */
+  .nav {
+    position: fixed; inset: 0 0 auto 0; z-index: 200;
+    transition: background .3s, border-color .3s;
+    border-bottom: 1px solid transparent;
+  }
+  .nav.scrolled { background: rgba(8,12,20,0.82); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-color: var(--border); }
+  .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+  .logo {
+    display: flex; align-items: center; gap: 10px; text-decoration: none;
+    font-family: var(--mono); font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: var(--text);
+  }
+  .logo-mark {
+    width: 32px; height: 32px; border-radius: 8px; display: grid; place-items: center;
+    background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    color: var(--bg); font-family: var(--serif); font-weight: 800; font-size: 15px; letter-spacing: 0;
+  }
+  .nav-links { display: flex; align-items: center; gap: 4px; list-style: none; }
+  .nav-links a {
+    display: block; padding: 8px 14px; border-radius: 999px; text-decoration: none;
+    font-size: 14px; color: var(--text-dim); transition: color .2s, background .2s;
+  }
+  .nav-links a:hover, .nav-links a.active { color: var(--text); background: var(--surface-2); }
+  .nav-links a.nav-cta { margin-left: 8px; color: var(--bg); background: var(--accent); font-weight: 500; }
+  .nav-links a.nav-cta:hover { background: var(--text); color: var(--bg); }
+  .menu-btn {
+    display: none; background: none; border: 1px solid var(--border); color: var(--text);
+    width: 42px; height: 42px; border-radius: 10px; cursor: pointer;
+  }
+  .menu-btn span { display: block; width: 18px; height: 1.5px; background: currentColor; margin: 4px auto; transition: transform .25s, opacity .25s; }
+  .menu-btn[aria-expanded="true"] span:nth-child(1) { transform: translateY(5.5px) rotate(45deg); }
+  .menu-btn[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+  .menu-btn[aria-expanded="true"] span:nth-child(3) { transform: translateY(-5.5px) rotate(-45deg); }
+
+  /* ---------- Hero ---------- */
+  .hero { position: relative; min-height: 100vh; display: flex; align-items: center; padding: 120px 0 80px; overflow: hidden; }
+  .hero::before {
+    content: ''; position: absolute; inset: 0; pointer-events: none;
+    background-image:
+      linear-gradient(rgba(124,200,255,0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(124,200,255,0.05) 1px, transparent 1px);
+    background-size: 56px 56px;
+    -webkit-mask-image: radial-gradient(ellipse 80% 70% at 60% 40%, #000 30%, transparent 75%);
+            mask-image: radial-gradient(ellipse 80% 70% at 60% 40%, #000 30%, transparent 75%);
+  }
+  .glow { position: absolute; border-radius: 50%; filter: blur(90px); pointer-events: none; }
+  .glow.one { width: 520px; height: 520px; background: #1e6fc8; top: -140px; right: -120px; opacity: .35; animation: drift 18s ease-in-out infinite alternate; }
+  .glow.two { width: 380px; height: 380px; background: #7cc8ff; bottom: -160px; left: -120px; opacity: .14; animation: drift 22s ease-in-out infinite alternate-reverse; }
+  @keyframes drift { to { transform: translate(-40px, 30px) scale(1.08); } }
+
+  .hero-grid { position: relative; display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 56px; align-items: center; }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 10px;
+    font-family: var(--mono); font-size: 12px; letter-spacing: 2.5px; text-transform: uppercase; color: var(--accent);
+    margin-bottom: 26px;
+  }
+  .pulse { width: 8px; height: 8px; border-radius: 50%; background: var(--green); box-shadow: 0 0 0 0 rgba(127,214,163,.6); animation: pulse 2.2s infinite; flex: none; }
+  @keyframes pulse { 70% { box-shadow: 0 0 0 10px rgba(127,214,163,0); } 100% { box-shadow: 0 0 0 0 rgba(127,214,163,0); } }
+  h1.name {
+    font-family: var(--serif); font-weight: 800; font-size: clamp(56px, 8.4vw, 112px);
+    line-height: .92; letter-spacing: -2px; margin-bottom: 28px;
+  }
+  h1.name em { font-style: italic; font-weight: 600; color: var(--accent); }
+  .lede {
+    font-family: var(--serif); font-weight: 400; font-size: clamp(21px, 2.4vw, 28px); line-height: 1.35;
+    color: var(--text); max-width: 620px; margin-bottom: 20px;
+  }
+  .lede em { font-style: italic; color: var(--accent); }
+  .hero-sub { color: var(--text-dim); font-size: 17px; max-width: 600px; margin-bottom: 36px; }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 36px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 10px; text-decoration: none;
+    padding: 14px 22px; border-radius: 999px; font-size: 15px; font-weight: 500;
+    border: 1px solid var(--border-hi); color: var(--text); transition: transform .2s, background .2s, border-color .2s, color .2s;
+  }
+  .btn:hover { transform: translateY(-2px); border-color: var(--accent); color: var(--accent); }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+  .btn.primary:hover { background: var(--text); border-color: var(--text); color: var(--bg); }
+  .btn svg { width: 16px; height: 16px; }
+  .open-to { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 13px; color: var(--text-muted); }
+  .open-to b { font-family: var(--mono); font-weight: 400; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--text-muted); margin-right: 4px; }
+  .chip {
+    font-family: var(--mono); font-size: 12px; color: var(--text-dim);
+    border: 1px solid var(--border); background: rgba(17,26,42,.7); border-radius: 999px; padding: 4px 11px;
   }
 
-  .skill-block p {
-    font-size: 13px;
-    color: var(--text-dim);
-    line-height: 1.7;
-  }
-
-  .different-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    gap: 24px;
-  }
-
-  .different-card {
+  /* Terminal */
+  .terminal {
     background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    padding: 28px;
-    transition: border-color 0.2s;
+    border: 1px solid var(--border-hi); border-radius: 14px; overflow: hidden;
+    box-shadow: 0 30px 80px -20px rgba(30,111,200,.35), 0 0 0 1px rgba(124,200,255,.04) inset;
+    font-family: var(--mono); font-size: 13px; line-height: 1.75;
+  }
+  .term-bar { display: flex; align-items: center; gap: 7px; padding: 12px 16px; border-bottom: 1px solid var(--border); background: var(--bg-2); }
+  .term-bar i { width: 11px; height: 11px; border-radius: 50%; }
+  .term-bar i:nth-child(1) { background: #e07a7a; } .term-bar i:nth-child(2) { background: #f2c46d; } .term-bar i:nth-child(3) { background: #7fd6a3; }
+  .term-bar span { margin-left: 10px; font-size: 11px; color: var(--text-muted); letter-spacing: 1px; }
+  .term-body { padding: 20px 20px 22px; min-height: 318px; color: var(--text-dim); white-space: pre-wrap; overflow-x: auto; }
+  .term-body .p { color: var(--accent); }
+  .term-body .ok { color: var(--green); }
+  .term-body .k { color: var(--text); }
+  .term-body .m { color: var(--text-muted); }
+  .term-body .hl { color: var(--gold); }
+  .cursor { display: inline-block; width: 8px; height: 15px; background: var(--accent); vertical-align: -2px; animation: blink 1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+
+  .scroll-hint {
+    position: absolute; bottom: 28px; left: 50%; transform: translateX(-50%);
+    font-family: var(--mono); font-size: 10px; letter-spacing: 3px; text-transform: uppercase; color: var(--text-muted);
+    display: flex; flex-direction: column; align-items: center; gap: 10px; text-decoration: none;
+  }
+  .scroll-hint::after { content: ''; width: 1px; height: 36px; background: linear-gradient(var(--text-muted), transparent); animation: drop 2s ease-in-out infinite; }
+  @keyframes drop { 0% { transform: scaleY(0); transform-origin: top; } 50% { transform: scaleY(1); transform-origin: top; } 51% { transform-origin: bottom; } 100% { transform: scaleY(0); transform-origin: bottom; } }
+
+  /* ---------- Proof strip ---------- */
+  .proof { border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); background: var(--bg-2); }
+  .proof-grid { display: grid; grid-template-columns: repeat(5, 1fr); }
+  .proof-item { padding: 34px 24px; border-right: 1px solid var(--border); }
+  .proof-item:last-child { border-right: none; }
+  .proof-num { font-family: var(--serif); font-weight: 800; font-size: clamp(30px, 3.2vw, 42px); line-height: 1; color: var(--text); margin-bottom: 10px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .proof-num.small { font-size: clamp(22px, 2.2vw, 30px); }
+  .proof-num span { color: var(--accent); }
+  .proof-label { font-size: 13px; line-height: 1.5; color: var(--text-muted); }
+
+  /* ---------- Sections ---------- */
+  section.block { padding: 120px 0; }
+  section.block.tight { padding-top: 40px; }
+  .section-head { display: grid; grid-template-columns: 1fr 1.2fr; gap: 48px; align-items: end; margin-bottom: 56px; }
+  .label {
+    font-family: var(--mono); font-size: 12px; letter-spacing: 3px; text-transform: uppercase; color: var(--accent);
+    display: flex; align-items: center; gap: 14px; margin-bottom: 18px;
+  }
+  .label::before { content: ''; width: 28px; height: 1px; background: var(--accent); }
+  h2.title { font-family: var(--serif); font-weight: 600; font-size: clamp(34px, 4.4vw, 54px); line-height: 1.05; letter-spacing: -1px; }
+  h2.title em { font-style: italic; color: var(--accent); }
+  .section-intro { color: var(--text-dim); font-size: 17px; max-width: 560px; }
+
+  /* Lanes */
+  .lanes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .lane {
+    position: relative; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+    padding: 32px 28px; transition: border-color .25s, transform .25s;
+  }
+  .lane:hover { border-color: var(--border-hi); transform: translateY(-3px); }
+  .lane-num { font-family: var(--mono); font-size: 12px; color: var(--text-muted); margin-bottom: 26px; }
+  .lane-icon { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; background: var(--accent-dim); color: var(--accent); margin-bottom: 20px; }
+  .lane-icon svg { width: 22px; height: 22px; }
+  .lane h3 { font-family: var(--serif); font-weight: 600; font-size: 24px; margin-bottom: 12px; }
+  .lane p { color: var(--text-dim); font-size: 15px; margin-bottom: 20px; }
+  .lane .proof-line { font-family: var(--mono); font-size: 12px; color: var(--text-muted); border-top: 1px dashed var(--border); padding-top: 16px; }
+  .lane .proof-line b { color: var(--accent); font-weight: 400; }
+
+  /* Case studies */
+  .case-feature {
+    display: grid; grid-template-columns: 1.25fr 1fr; gap: 40px;
+    background: radial-gradient(120% 140% at 100% 0%, rgba(61,155,233,.14), transparent 55%), var(--surface);
+    border: 1px solid var(--border-hi); border-radius: 16px; padding: 44px; margin-bottom: 20px;
+  }
+  .kicker { font-family: var(--mono); font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--accent); margin-bottom: 14px; }
+  .case-feature h3, .card h3 { font-family: var(--serif); font-weight: 600; line-height: 1.2; }
+  .case-feature h3 { font-size: 30px; margin-bottom: 16px; }
+  .case-feature p { color: var(--text-dim); margin-bottom: 14px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 18px; }
+  .tag { font-family: var(--mono); font-size: 11px; color: var(--text-muted); border: 1px solid var(--border); border-radius: 4px; padding: 3px 8px; }
+
+  .chart-card { background: var(--bg-2); border: 1px solid var(--border); border-radius: 12px; padding: 26px; align-self: center; }
+  .chart-title { font-family: var(--mono); font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--text-muted); margin-bottom: 22px; }
+  .bar-row { margin-bottom: 20px; }
+  .bar-meta { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 8px; font-size: 14px; color: var(--text-dim); }
+  .bar-meta strong { font-family: var(--serif); font-size: 24px; font-weight: 600; color: var(--text); }
+  .bar-track { position: relative; height: 12px; border-radius: 999px; background: var(--surface-2); overflow: hidden; }
+  .bar-fill { position: absolute; inset: 0 auto 0 0; width: 0; border-radius: 999px; transition: width 1.4s cubic-bezier(.2,.8,.2,1); }
+  .bar-fill.base { background: var(--red); }
+  .bar-fill.goal { background: var(--text-muted); }
+  .bar-fill.result { background: linear-gradient(90deg, var(--accent-2), var(--green)); }
+  .chart-note { font-size: 12px; color: var(--text-muted); margin-top: 18px; }
+
+  .card-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+  .card {
+    position: relative; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+    padding: 30px; transition: border-color .25s, transform .25s, background .25s; display: flex; flex-direction: column;
+  }
+  .card:hover { border-color: var(--border-hi); transform: translateY(-3px); background: var(--surface-2); }
+  .card h3 { font-size: 22px; margin-bottom: 12px; }
+  .card p { color: var(--text-dim); font-size: 15px; }
+  .card .tags { margin-top: auto; padding-top: 20px; }
+
+  /* Builds */
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
+  .filter {
+    font-family: var(--mono); font-size: 12px; letter-spacing: .5px; cursor: pointer;
+    background: transparent; color: var(--text-dim); border: 1px solid var(--border); border-radius: 999px; padding: 8px 16px;
+    transition: all .2s;
+  }
+  .filter:hover { color: var(--text); border-color: var(--border-hi); }
+  .filter[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+
+  .builds { display: grid; grid-template-columns: repeat(6, 1fr); gap: 20px; }
+  .build { grid-column: span 2; }
+  .build.wide { grid-column: span 3; }
+  .build.hero-build {
+    grid-column: 1 / -1; display: grid; grid-template-columns: 1.3fr 1fr; gap: 40px;
+    background: radial-gradient(120% 140% at 0% 0%, rgba(61,155,233,.16), transparent 55%), var(--surface);
+    border-color: var(--border-hi); padding: 40px;
+  }
+  .build.is-hidden { display: none; }
+  .build-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+  .build-top .kicker { margin: 0; }
+  .status { display: inline-flex; align-items: center; gap: 6px; font-family: var(--mono); font-size: 11px; color: var(--green); white-space: nowrap; }
+  .status::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+  .status.code { color: var(--silver); }
+  .build h3 { font-size: 23px; }
+  .build .one-liner { font-family: var(--serif); font-style: italic; color: var(--accent); font-size: 16px; margin-bottom: 12px; }
+  .build p + p { margin-top: 12px; }
+  .links { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 18px; }
+  .links { position: relative; z-index: 2; gap: 10px; }
+  .links a {
+    display: inline-flex; align-items: center; gap: 6px; text-decoration: none;
+    font-family: var(--mono); font-size: 12px; color: var(--text);
+    border: 1px solid var(--border-hi); background: var(--bg-2); border-radius: 999px; padding: 6px 13px;
+    transition: color .2s, border-color .2s, background .2s;
+  }
+  .links a:hover { color: var(--bg); background: var(--accent); border-color: var(--accent); }
+  .build h3 a.tile-link { color: inherit; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; transition: color .2s; }
+  .build h3 a.tile-link::after { content: ''; position: absolute; inset: 0; z-index: 1; border-radius: inherit; }
+  .build h3 a.tile-link .h-arrow { width: 14px; height: 14px; flex: none; color: var(--accent); opacity: .7; transition: transform .2s, opacity .2s; }
+  .build:hover h3 a.tile-link { color: var(--accent); }
+  .build:hover h3 a.tile-link .h-arrow { opacity: 1; transform: translate(2px, -2px); }
+  .build { cursor: pointer; }
+  .links a svg { width: 12px; height: 12px; }
+
+  .stat-stack { display: grid; gap: 12px; align-content: center; }
+  .stat-row {
+    display: flex; justify-content: space-between; align-items: center; gap: 16px;
+    background: var(--bg-2); border: 1px solid var(--border); border-radius: 10px; padding: 16px 20px;
+  }
+  .stat-row .k { font-family: var(--mono); font-size: 11px; letter-spacing: 1px; text-transform: uppercase; color: var(--text-muted); }
+  .stat-row .v { font-family: var(--serif); font-size: 20px; font-weight: 600; color: var(--text); text-align: right; }
+  .stat-row .v.good { color: var(--green); }
+
+  .pipeline { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 18px 0 4px; }
+  .pipeline span {
+    font-family: var(--mono); font-size: 11px; color: var(--text-dim);
+    background: var(--bg-2); border: 1px solid var(--border); border-radius: 4px; padding: 4px 8px;
+  }
+  .pipeline span.arrow { border: none; background: none; color: var(--text-muted); padding: 4px 0; }
+
+  .mini-stats { display: flex; gap: 22px; margin: 16px 0 2px; flex-wrap: wrap; }
+  .mini-stats div { font-size: 12px; color: var(--text-muted); line-height: 1.35; }
+  .mini-stats strong { display: block; font-family: var(--serif); font-size: 21px; font-weight: 600; color: var(--text); }
+
+  /* How I work */
+  .work-notes { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+  .note { padding: 32px; border-left: 2px solid var(--accent); background: linear-gradient(90deg, var(--accent-dim), transparent 70%); border-radius: 0 var(--radius) var(--radius) 0; }
+  .note h3 { font-family: var(--serif); font-weight: 600; font-size: 22px; line-height: 1.25; margin-bottom: 12px; }
+  .note p { color: var(--text-dim); font-size: 15px; }
+
+  /* Experience */
+  .xp-grid { display: grid; grid-template-columns: 1.35fr 1fr; gap: 56px; }
+  .timeline { position: relative; padding-left: 28px; }
+  .timeline::before { content: ''; position: absolute; left: 5px; top: 8px; bottom: 8px; width: 1px; background: linear-gradient(var(--accent), var(--border) 80%); }
+  .role { position: relative; padding-bottom: 38px; }
+  .role:last-child { padding-bottom: 0; }
+  .role::before { content: ''; position: absolute; left: -28px; top: 7px; width: 11px; height: 11px; border-radius: 50%; background: var(--bg); border: 2px solid var(--accent); }
+  .role-when { font-family: var(--mono); font-size: 12px; color: var(--text-muted); margin-bottom: 4px; }
+  .role h3 { font-family: var(--serif); font-weight: 600; font-size: 21px; line-height: 1.25; }
+  .role .org { color: var(--accent); font-size: 14px; margin-bottom: 10px; }
+  .role ul { list-style: none; display: grid; gap: 6px; }
+  .role li { position: relative; padding-left: 16px; color: var(--text-dim); font-size: 15px; }
+  .role li::before { content: ''; position: absolute; left: 0; top: 11px; width: 6px; height: 1px; background: var(--text-muted); }
+
+  .side-stack { display: grid; gap: 20px; align-content: start; }
+  .panel { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 28px; }
+  .panel h3 { font-family: var(--mono); font-weight: 400; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; color: var(--accent); margin-bottom: 18px; }
+  .edu { margin-bottom: 18px; }
+  .edu:last-child { margin-bottom: 0; }
+  .edu strong { display: block; font-family: var(--serif); font-weight: 600; font-size: 18px; line-height: 1.3; }
+  .edu span { display: block; font-size: 13px; color: var(--text-muted); margin: 2px 0 8px; }
+  .edu p { font-size: 14px; color: var(--text-dim); }
+  .plain-list { list-style: none; display: grid; gap: 10px; }
+  .plain-list li { font-size: 14px; color: var(--text-dim); padding-left: 18px; position: relative; }
+  .plain-list li::before { content: '\2713'; position: absolute; left: 0; color: var(--green); font-size: 12px; top: 1px; }
+
+  /* Toolkit */
+  .toolkit { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .tool-group { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 26px; }
+  .tool-group h3 { font-family: var(--serif); font-weight: 600; font-size: 19px; margin-bottom: 16px; }
+  .tool-group .tags { margin-top: 0; }
+  .tool-group .tag { font-size: 12px; color: var(--text-dim); padding: 5px 10px; border-radius: 999px; }
+
+  /* Off the clock */
+  .bench { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .bench-item { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; transition: border-color .25s; }
+  .bench-item:hover { border-color: var(--border-hi); }
+  .bench-item .emoji { font-size: 22px; margin-bottom: 12px; }
+  .bench-item h3 { font-family: var(--serif); font-weight: 600; font-size: 18px; margin-bottom: 8px; }
+  .bench-item p { font-size: 14px; color: var(--text-dim); }
+  .bench-item a { color: var(--accent); }
+
+  /* Contact */
+  .contact { position: relative; padding: 140px 0; text-align: center; overflow: hidden; border-top: 1px solid var(--border); }
+  .glow.three { width: 600px; height: 600px; background: #1e6fc8; left: 50%; top: 50%; transform: translate(-50%, -50%); opacity: .22; }
+  .contact-inner { position: relative; max-width: 760px; margin: 0 auto; }
+  .contact h2 { font-family: var(--serif); font-weight: 800; font-size: clamp(40px, 6vw, 76px); line-height: 1; letter-spacing: -1.5px; margin-bottom: 22px; }
+  .contact h2 em { font-style: italic; font-weight: 600; color: var(--accent); }
+  .contact p { color: var(--text-dim); font-size: 18px; margin-bottom: 36px; }
+  .contact .label { justify-content: center; }
+  .contact .cta-row { justify-content: center; }
+  .facts { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 10px; }
+
+  footer { border-top: 1px solid var(--border); padding: 28px 0; }
+  .foot { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; font-family: var(--mono); font-size: 12px; color: var(--text-muted); }
+  .foot a { color: var(--text-dim); text-decoration: none; }
+  .foot a:hover { color: var(--accent); }
+
+  /* Reveal */
+  .js .reveal { opacity: 0; transform: translateY(26px); transition: opacity .8s ease, transform .8s cubic-bezier(.2,.8,.2,1); }
+  .js .reveal.visible { opacity: 1; transform: none; }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width: 1020px) {
+    .hero-grid { grid-template-columns: 1fr; gap: 48px; }
+    .terminal { max-width: 620px; }
+    .proof-grid { grid-template-columns: repeat(3, 1fr); }
+    .proof-item:nth-child(3) { border-right: none; }
+    .proof-item:nth-child(n+4) { border-top: 1px solid var(--border); }
+    .section-head { grid-template-columns: 1fr; gap: 16px; }
+    .lanes, .toolkit, .bench { grid-template-columns: 1fr 1fr; }
+    .case-feature, .build.hero-build, .xp-grid { grid-template-columns: 1fr; }
+    .builds { grid-template-columns: 1fr 1fr; }
+    .build, .build.wide { grid-column: span 1; }
+  }
+  @media (max-width: 760px) {
+    .wrap { padding: 0 22px; }
+    .menu-btn { display: block; }
+    .nav-links {
+      position: fixed; top: 68px; left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 0;
+      background: rgba(8,12,20,0.97); border-bottom: 1px solid var(--border); padding: 10px 16px 18px;
+      transform: translateY(-130%); transition: transform .3s ease; visibility: hidden;
+    }
+    .nav-links.open { transform: none; visibility: visible; }
+    .nav-links a { padding: 14px 12px; border-radius: 8px; font-size: 16px; }
+    .nav-links a.nav-cta { margin: 8px 0 0; text-align: center; }
+    .nav.menu-open { background: rgba(8,12,20,0.97); }
+    .hero { padding: 108px 0 72px; min-height: auto; }
+    .term-body { min-height: 0; font-size: 11.5px; }
+    .proof-grid { grid-template-columns: 1fr 1fr; }
+    .proof-item { border-right: 1px solid var(--border) !important; border-top: 1px solid var(--border); padding: 26px 18px; }
+    .proof-item:nth-child(-n+2) { border-top: none; }
+    .proof-item:nth-child(2n) { border-right: none !important; }
+    .proof-item:last-child { grid-column: 1 / -1; border-right: none !important; }
+    section.block { padding: 84px 0; }
+    .lanes, .card-grid, .builds, .work-notes, .toolkit, .bench { grid-template-columns: 1fr; }
+    .case-feature, .build.hero-build { padding: 28px; }
+    .stat-row { flex-direction: column; align-items: flex-start; gap: 4px; }
+    .stat-row .v { text-align: left; }
+    .scroll-hint { display: none; }
+    .contact { padding: 100px 0; }
+    .foot { justify-content: center; text-align: center; }
   }
 
-  .different-card:hover { border-color: var(--accent); }
-
-  .different-card h3 {
-    font-family: "Fraunces", serif;
-    font-size: 17px;
-    font-weight: 600;
-    color: var(--text);
-    margin-bottom: 12px;
-    line-height: 1.3;
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    .js .reveal { opacity: 1; transform: none; }
   }
 
-  .different-card p {
-    font-size: 13px;
-    color: var(--text-dim);
-    line-height: 1.7;
+  /* ---------- Print ---------- */
+  @media print {
+    @page { margin: 14mm; }
+    body { background: #fff; color: #1a1a1a; font-size: 11pt; }
+    .nav, .scroll-hint, .glow, .filters, .terminal, .cta-row, .hero::before, .links, .skip-link { display: none !important; }
+    .js .reveal { opacity: 1 !important; transform: none !important; }
+    .hero { min-height: 0; padding: 0 0 16px; }
+    .hero-grid { grid-template-columns: 1fr; }
+    section.block, .contact { padding: 18px 0; }
+    .proof, .card, .lane, .case-feature, .build, .panel, .tool-group, .bench-item, .chart-card, .stat-row, .note { background: #f6f5fa !important; border-color: #ddd !important; break-inside: avoid; }
+    .build.is-hidden { display: flex !important; }
+    h1.name, h2.title, .lede, .card h3, .lane h3, .role h3, .contact h2 { color: #1a1a1a; }
+    h1.name em, h2.title em, .label, .kicker, .lede em, .contact h2 em, .role .org, .one-liner { color: #1a5f9e !important; }
+    p, li, .hero-sub, .section-intro, .proof-label { color: #333 !important; }
+    .proof-num, .stat-row .v, .bar-meta strong, .mini-stats strong { color: #1a1a1a !important; }
   }
-
-  @media (max-width: 768px) {
-    .skills-grid-section { grid-template-columns: 1fr; }
-    .different-grid { grid-template-columns: 1fr; }
-  }
-
 </style>
+<script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
 
-<nav>
-  <a href="#" class="nav-logo">D. Cappillo</a>
-</nav>
+<a class="skip-link" href="#main">Skip to content</a>
 
-<section class="hero">
-  <p class="hero-tag">Educator · Researcher · Program Evaluator · Problem Solver · Builder</p>
-  <h1 class="hero-name">Derek<br><em>Cappillo</em></h1>
-  <p class="hero-subtitle">I analyze data, evaluate programs, implement curriculum, and solve problems. Fifteen years of turning messy information into STEM decisions that actually matter. Getting to an answer is easy. The WHY behind it is where things get interesting.</p>
-  <p class="hero-disclaimer">
-    B.A. Pure Mathematics · M.Ed. Evaluation and Measurement · NASA<br>
-    <span>Currently: teaching mathematics in Harford County, MD.</span><br>
-    Next: Bringing research, evaluation, and coaching to an organization rethinking how people actually learn in 2026.
-  </p>
-  <p class="hero-scroll">Scroll to see more</p>
-</section>
+<!-- NAV -->
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a href="#top" class="logo" aria-label="Derek Cappillo, back to top"><span class="logo-mark">DC</span><span>Cappillo</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#research">Research</a></li>
+      <li><a href="#builds">Builds</a></li>
+      <li><a href="#how">How I work</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="resume.pdf" class="nav-cta" target="_blank" rel="noopener">Resume</a></li>
+    </ul>
+  </div>
+</header>
 
-<section id="about">
-  <p class="section-label reveal">About</p>
-  <div class="about-grid">
-    <div class="about-text reveal">
-      <h2>I make complicated things make sense.</h2>
-      <p>My background is an unlikely combination of mathematics, federal program evaluation, and over a decade in classrooms where I had to make complex things make sense to people who were not convinced they needed to understand them. That last skill turns out to be useful everywhere.</p>
-      <p>At NASA Glenn Research Center I ran mixed-methods evaluations of national STEM programs. I designed research instruments, conducted focus groups and interviews, coded qualitative data in NVivo, and synthesized findings into reports that went to senior government leadership. I wanted to understand what people actually experienced, where the friction was, and what needed to change.</p>
-      <p>I hold a B.A. in Pure Mathematics and an M.Ed. in Evaluation and Measurement from Kent State University. I code in Python and have fun in HTML. I build things. I fix things. I figure things out. I am based in Fallston, Maryland and eligible to obtain a Public Trust or Secret clearance.</p>
+<main id="main">
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="glow one"></div>
+  <div class="glow two"></div>
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow reveal"><span class="pulse" aria-hidden="true"></span>Researcher · Data Analyst · Evaluator · Builder</p>
+      <h1 class="name reveal">Derek<br><em>Cappillo</em></h1>
+      <p class="lede reveal">I find out <em>why</em> the numbers came out the way they did. Then I build the tool that finds out faster.</p>
+      <p class="hero-sub reveal">Fifteen years across federal program evaluation for NASA, college and high school mathematics, and curriculum built from a blank page. B.A. in Pure Mathematics, M.Ed. in Evaluation and Measurement. After hours I ship data pipelines, Android apps, games, and an AI agent system that has to show its evidence.</p>
+      <div class="cta-row reveal">
+        <a href="#builds" class="btn primary">See the work
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+        <a href="resume.pdf" class="btn" target="_blank" rel="noopener">Resume (PDF)</a>
+        <a href="https://www.linkedin.com/in/derek-cappillo-66a445109" class="btn" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+      <div class="open-to reveal">
+        <b>Open to</b>
+        <span class="chip">Data Analyst</span>
+        <span class="chip">Research Analyst</span>
+        <span class="chip">Program Analyst</span>
+        <span class="chip">Evaluation</span>
+        <span class="chip">Builder roles</span>
+      </div>
     </div>
-    <div class="about-stats reveal">
-      <div class="stat-card">
-        <div class="stat-number">14+</div>
-        <div class="stat-label">Percentile points above state-projected growth, averaged per student since 2020</div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-number">100%</div>
-        <div class="stat-label">Of pilot cohort reached grade-level reading proficiency by end of year. Goal was 80%.</div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-number">15+</div>
-        <div class="stat-label">Years designing research, building curriculum, and explaining hard things to skeptical audiences</div>
-      </div>
+
+    <div class="terminal reveal" role="img" aria-label="A playful terminal search for a candidate with math, evaluation and coding skills. It returns one match: Derek Cappillo, somehow still available.">
+      <div class="term-bar" aria-hidden="true"><i></i><i></i><i></i><span>talent-search.sh</span></div>
+      <div class="term-body" id="term" aria-hidden="true"><span class="p">$ </span><span class="k">find-candidate --math --evaluation --ships-code</span>
+<span class="hl">1 match found. </span><span class="k">Somehow still available.</span></div>
     </div>
   </div>
+  <a href="#proof" class="scroll-hint">Scroll</a>
 </section>
 
-<section id="work">
-  <p class="section-label reveal">Featured Work</p>
-  <div class="work-grid">
+<!-- PROOF -->
+<div class="proof" id="proof">
+  <div class="wrap proof-grid">
+    <div class="proof-item reveal">
+      <div class="proof-num"><span data-count="15">15</span></div>
+      <div class="proof-label">Years across research, evaluation, teaching and curriculum design</div>
+    </div>
+    <div class="proof-item reveal">
+      <div class="proof-num"><span data-count="14">14</span>+</div>
+      <div class="proof-label">Percentile points above state-projected growth, averaged annually since 2020</div>
+    </div>
+    <div class="proof-item reveal">
+      <div class="proof-num"><span data-count="95">95</span>%+</div>
+      <div class="proof-label">Proficiency since 2020 in a course I built from a list of standards</div>
+    </div>
+    <div class="proof-item reveal">
+      <div class="proof-num"><span data-count="100">100</span>%</div>
+      <div class="proof-label">Of a literacy cohort on grade level. The goal was 80%.</div>
+    </div>
+    <div class="proof-item reveal">
+      <div class="proof-num small"><span data-count="25456119">25,456,119</span></div>
+      <div class="proof-label">Four-word Wordle sets my 4rdle search finds, every one of them</div>
+    </div>
+  </div>
+</div>
 
-    <div class="work-card work-card-featured reveal">
+<!-- WHAT I BRING -->
+<section class="block" id="lanes">
+  <div class="wrap">
+    <div class="section-head">
       <div>
-        <p class="work-card-tag">Case Study · 2023-2024</p>
-        <h3>Read-to-Connect: A Cross-Disciplinary Literacy Framework</h3>
-        <p>Designed and led professional development for a cross-disciplinary Community of Practice at Pitt County Schools Early College High School, training teachers across different subjects in shared literacy strategies (highlighting, vocabulary parking lot, and a structured annotation-to-application framework), built to work in any classroom. Coached the team through implementation, then presented the evidence-based results to our local Network Improvement Community. Scored using a custom 1-4 rubric across Summary, Connect, and Apply domains. The results were not subtle.</p>
-        <div class="work-card-meta">
-          <span class="tag">PD Facilitation</span>
-          <span class="tag">Cross-Disciplinary Coaching</span>
-          <span class="tag">NIC Presentation</span>
-          <span class="tag">Evaluation Design</span>
-          <span class="tag">Mixed Methods</span>
-          <span class="tag">COP</span>
-        </div>
+        <p class="label reveal">What I bring</p>
+        <h2 class="title reveal">Three skill sets that rarely <em>share a desk.</em></h2>
       </div>
-      <div class="outcome-box">
-        <div class="outcome-row">
-          <span class="label">Baseline</span>
-          <span class="value bad">60% below grade level</span>
-        </div>
-        <div class="outcome-row">
-          <span class="label">Goal</span>
-          <span class="value">80% on grade level</span>
-        </div>
-        <div class="outcome-row">
-          <span class="label">Actual Result</span>
-          <span class="value good">100% on grade level</span>
-        </div>
-      </div>
+      <p class="section-intro reveal">Somewhere between mathematics, program evaluation and a lot of years explaining hard things to people who didn't ask, I ended up with a combination that's hard to file under one heading. Here's how it breaks down.</p>
     </div>
-
-    <div class="work-card reveal">
-      <p class="work-card-tag">Federal Evaluation · 2016</p>
-      <h3>National STEM Program Evaluation, NASA Glenn Research Center</h3>
-      <p>Served on a federal evaluation team assessing national STEM programs. Designed research instruments, facilitated focus groups and interviews, applied the Pear Institute 12 Dimensions of Success rubric, coded qualitative data in NVivo, and synthesized findings for senior NASA leadership. Classic question: is this program actually working, and how do we know?</p>
-      <div class="work-card-meta">
-        <span class="tag">Qualitative Research</span>
-        <span class="tag">NVivo</span>
-        <span class="tag">Federal Program</span>
-        <span class="tag">Mixed Methods</span>
-      </div>
-    </div>
-
-    <div class="work-card reveal">
-      <p class="work-card-tag">Curriculum Design · 2018-2026</p>
-      <h3>NC Math III: Built From Nothing</h3>
-      <p>Assigned to teach a course covering algebra II, geometry, trigonometry, and statistics simultaneously. Provided: a list of standards. Not provided: a textbook, resources, or a roadmap. Built the entire curriculum from scratch. Students achieved greater than 95% proficiency since 2020. Students consistently met or exceeded state performance projections.</p>
-      <div class="work-card-meta">
-        <span class="tag">Curriculum Design</span>
-        <span class="tag">Data Analysis</span>
-        <span class="tag">Outcome Tracking</span>
-      </div>
-    </div>
-
-  </div>
-
-<div class="work-card work-card-featured reveal">
-  <div>
-    <p class="work-card-tag">Independent Build · 2026</p>
-    <h3>Olympus: An AI Agent Team That Has to Show Its Work</h3>
-    <p>I run my own JARVIS on Hermes Agent, and I gave it one rule I wish more people followed: no claim counts without evidence. Every task gets sorted into a tier. Quick lookups get a straight answer. Anything bigger runs through a pipeline of single-job "hats" named after Greek gods: Athena plans, Atlas researches, Aletheia fact-checks, Monus guards the rules, Hephaestus builds, Argus reviews, and Iris delivers. Every pass writes to an append-only log, a script audits that log before anything ships, and no hat is allowed to check work made on its own engine. It runs on rotating free models with a backup for every seat, and it keeps a notebook of its own mistakes that it reads before every new job. Then I built an interactive diagram of the whole thing, where each hat reads its job out loud. <a href="https://cappillolympus.netlify.app/" target="_blank" style="color: var(--accent);">Explore the interactive diagram.</a></p>
-    <div class="work-card-meta">
-      <span class="tag">Agentic AI</span>
-      <span class="tag">Multi-Model Orchestration</span>
-      <span class="tag">Verification Design</span>
-      <span class="tag">Local LLMs</span>
-    </div>
-  </div>
-  <div class="outcome-box">
-    <div class="outcome-row">
-      <span class="label">Roles</span>
-      <span class="value">14 hats, one job each</span>
-    </div>
-    <div class="outcome-row">
-      <span class="label">Engines</span>
-      <span class="value">8 model families, backup per seat</span>
-    </div>
-    <div class="outcome-row">
-      <span class="label">House Rule</span>
-      <span class="value good">No evidence = FAIL</span>
-    </div>
-  </div>
-</div>
-
-<div class="work-card work-card-featured reveal">
-  <div>
-    <p class="work-card-tag">Data Pipeline · 2026</p>
-    <h3>Capjobs: A Job Search, Treated as a Data Problem</h3>
-    <p>Job boards are built to keep you scrolling. I wanted a ranked list. So I wrote a Python pipeline that pulls listings from the Adzuna and USAJobs APIs, runs local and remote searches for every keyword, drops exclusions and duplicates, flags anything that needs an active clearance or hangs on a contract award, scores what's left against weighted keywords, and writes one sorted CSV. The rules live in a config file, so the search changes without touching the code. <a href="https://github.com/dcappillo/Capjobs" target="_blank" style="color: var(--accent);">Code on GitHub.</a></p>
-    <div class="work-card-meta">
-      <span class="tag">Python</span>
-      <span class="tag">REST APIs</span>
-      <span class="tag">Data Cleaning</span>
-      <span class="tag">Relevance Scoring</span>
-    </div>
-  </div>
-  <div class="outcome-box">
-    <div class="outcome-row">
-      <span class="label">Sources</span>
-      <span class="value">2 public APIs</span>
-    </div>
-    <div class="outcome-row">
-      <span class="label">Searches Per Keyword</span>
-      <span class="value">4, local and remote</span>
-    </div>
-    <div class="outcome-row">
-      <span class="label">Output</span>
-      <span class="value good">One ranked, flagged CSV</span>
-    </div>
-  </div>
-</div>
-
-<div class="work-card work-card-featured reveal">
-  <div>
-    <p class="work-card-tag">Analysis · 2026</p>
-    <h3>4rdle: Which Wordle Opener Is Actually Best?</h3>
-    <p>It started as a question about my own four-word Wordle opener. First I built a browser tool that finds every set of words with no repeated letters, using bitmasks and Web Workers: 25,456,119 four-word sets from the full word list. Then I scored openers against the 2,315 answers in Python. Letter coverage turned out to be a blunt instrument, because 1,247 sets tie for the maximum. Counting letters that land in the right position breaks the tie, and my own opener ranks 1,172 of those 1,247. I still play it. <a href="https://github.com/dcappillo/4rdle" target="_blank" style="color: var(--accent);">Code and write-up on GitHub.</a></p>
-    <div class="work-card-meta">
-      <span class="tag">Combinatorics</span>
-      <span class="tag">Python</span>
-      <span class="tag">JavaScript</span>
-      <span class="tag">Web Workers</span>
-    </div>
-  </div>
-  <div class="outcome-box">
-    <div class="outcome-row">
-      <span class="label">Four-Word Sets Found</span>
-      <span class="value">25,456,119</span>
-    </div>
-    <div class="outcome-row">
-      <span class="label">Tied on Coverage</span>
-      <span class="value">1,247 sets</span>
-    </div>
-    <div class="outcome-row">
-      <span class="label">My Own Opener</span>
-      <span class="value bad">Rank 1,172 of 1,247</span>
-    </div>
-  </div>
-</div>
-
-<div class="work-card work-card-featured reveal">
-  <div>
-    <p class="work-card-tag">Independent Build · 2026</p>
-    <h3>Baltiword: A Baltimore-Themed Wordle, Built and Shipped Solo</h3>
-    <p>A six-letter Wordle-like game built in React/Vite, deployed live, with a Baltimore proper noun answer pool, deterministic daily word seeding, hints, colorblind mode, and a 19,000-word valid guess list. Pitching to Baltimore Fish Bowl for local promotion.</p>
-    <div class="work-card-meta">
-      <span class="tag">React</span>
-      <span class="tag">Vite</span>
-      <span class="tag">Product Design</span>
-      <span class="tag">Local Partnership</span>
-    </div>
-  </div>
-  <div class="outcome-box">
-    <div class="outcome-row">
-      <span class="label">Word Length</span>
-      <span class="value">Six letters</span>
-    </div>
-    <div class="outcome-row">
-      <span class="label">Guess List</span>
-      <span class="value">19,000 words</span>
-    </div>
-    <div class="outcome-row">
-      <span class="label">Status</span>
-      <span class="value good">Live, shipped solo</span>
-    </div>
-  </div>
-</div>
-
-<div class="work-card work-card-featured reveal">
-  <div>
-    <p class="work-card-tag">Independent Build · 2026</p>
-    <h3>CapFootball: A Football GM Sim, Refactored and Tested</h3>
-    <p>Started as a single ~19,000-line HTML file, because that's how these things always start. Rebuilt it into 66 source files organized by system, with an esbuild pipeline and a headless test suite that plays full seasons from a fixed random seed, so the same league comes out every time and a change that breaks the game fails the build. Then I played it like someone trying to break it. That turned up $1 contracts, signings that skipped the salary cap, an end-of-season step that ran twice and aged the whole league, and an offseason bug that quietly deleted hundreds of players a year. All fixed, plus the original crash affectionately known as the Black Monday bug. A balance test now plays ten seasons and fails if ratings drift or the league stops carrying 20 to 40 elite players. <a href="https://github.com/dcappillo/Dcap-Football" target="_blank" style="color: var(--accent);">Code on GitHub.</a></p>
-    <div class="work-card-meta">
-      <span class="tag">JavaScript</span>
-      <span class="tag">Automated Testing</span>
-      <span class="tag">Systems Design</span>
-      <span class="tag">Simulation Balancing</span>
-    </div>
-  </div>
-  <div class="outcome-box">
-    <div class="outcome-row">
-      <span class="label">Started As</span>
-      <span class="value bad">1 monolithic file</span>
-    </div>
-    <div class="outcome-row">
-      <span class="label">Refactored To</span>
-      <span class="value">66 files, tested build</span>
-    </div>
-    <div class="outcome-row">
-      <span class="label">Scope</span>
-      <span class="value good">Full 32-team league sim</span>
-    </div>
-  </div>
-</div>
-</section>
-
-
-<!-- SKILLS -->
-<section id="skills">
-  <p class="section-label reveal">Skills and Expertise</p>
-  <div class="skills-grid-section reveal">
-
-    <div class="skill-block">
-      <h4>Data Analysis and Statistics</h4>
-      <p>Statistical analysis (descriptive, inferential, regression, multivariate) · Data visualization · Performance metrics tracking · Trend analysis · Survey design and analysis · Quantitative and qualitative research methods · SPSS · Python · Excel (advanced) · Tableau · R · SAS · SQL</p>
-    </div>
-
-    <div class="skill-block">
-      <h4>Program Evaluation</h4>
-      <p>Needs assessment and gap analysis · Program effectiveness evaluation · Impact measurement and outcome tracking · Assessment design and validation · Evidence-based recommendations · Stakeholder reporting · Mixed-methods evaluation design</p>
-    </div>
-
-    <div class="skill-block">
-      <h4>STEM and Training</h4>
-      <p>Curriculum design and development · Training material creation · Translating technical concepts for non-technical audiences · Learning assessment design · Professional development facilitation · Federal STEM program coordination</p>
-    </div>
-
-    <div class="skill-block">
-      <h4>Communication and Coordination</h4>
-      <p>Executive briefings and stakeholder presentations · Technical report writing · Cross-functional team collaboration · Project and timeline management · Explaining complex findings to any audience · NVivo · SharePoint · Google Suite</p>
-    </div>
-
-  </div>
-</section>
-
-<section id="builds">
-  <p class="section-label reveal">Things I Built Because I Wanted To</p>
-  <div class="builds-grid">
-    <div class="build-card reveal">
-      <div class="build-icon">🎮</div>
-      <h4>Raspberry Pi Gameboy</h4>
-      <p>Installed a Raspberry Pi 2 inside an original 1989 Gameboy case. Soldered wires. Coded inputs to pins. Modded the screen for a modern backlit display. Got it running as a functional emulator. No tutorial. No deadline. Just a problem worth solving. This was before AI could baby-step anyone through a project like this.</p>
-    </div>
-    <div class="build-card reveal">
-      <div class="build-icon">🕹️</div>
-      <h4>Microcontroller Fun</h4>
-      <p>Programmed an Arduino board into a fully functional arcade joystick gamepad. Built custom smart home devices using ESP32 microcontrollers. The ESP32 is genuinely a remarkable little chip and costs about four dollars.</p>
-    </div>
-    <div class="build-card reveal">
-      <div class="build-icon">⚡</div>
-      <h4>DIY Charging Systems</h4>
-      <p>I've repurposed solar panels from dollar store products to charge lithium batteries. They work and they were free because I was salvaging old lithium batteries and broken solar lights. I've also taken salvaged lithium batteries and built custom charging modules using TP4056 boards. Both involved more soldering than most people are comfortable with, but end up fitting my needs nicely.</p>
-    </div>
-    <div class="build-card reveal">
-      <div class="build-icon">🔧</div>
-      <h4>Console Repair and Flip</h4>
-      <p>Diagnosed, repaired, and resold PS4 and Xbox One units. Sourced replacement components independently. Turns out a lot of console failures are boring and easily fixable if you are willing to open the thing up.</p>
-    </div>
-    <div class="build-card reveal">
-      <div class="build-icon">🤖</div>
-      <h4>AI Fluency</h4>
-      <p>Not a passive user. I build with AI, prompt with precision, and understand what is actually happening under the hood. I use it as a force multiplier for research, writing, data analysis, and problem solving. I built this website with it, run Stable Diffusion and Ollama locally on my own machine, and have used it to accelerate everything from combinatorics projects to curriculum design. I also built my own JARVIS: a Hermes agent that routes work across eight model families and makes every agent show evidence. That's Olympus, up in Featured Work. I know when to use it, how to use it well, and its limitations. </p>
-    </div>
-    <div class="build-card reveal">
-      <div class="build-icon">💻</div>
-      <h4>Computer Fluency</h4>
-      <p>Built every personal desktop from components, customized to my wants and needs. On the software side, most of my project work has been in Python and HTML, but give me a terminal and I can figure out where I am.</p>
-    </div>
-<div class="build-card reveal">
-  <div class="build-icon">🏈</div>
-  <h4>Roster Validator</h4>
-  <p>A companion tool for CapFootball that cross-references player names against a live Sleeper API database before roster and draft data ever loads into the game. Catches bad matches and formatting errors before they become bugs in the sim.</p>
-</div>
-<div class="build-card reveal">
-  <div class="build-icon">📦</div>
-  <h4>Cap'n Cappy's Goods: eBay Store</h4>
-  <p>Built and run an eBay store from scratch selling household items, books, and trading cards. $5,700+ in sales in the first 90 days. 280 items sold with 100% positive buyer feedback. Sourcing, pricing, listing, and shipping logistics, all self-managed.</p>
-</div>
-  </div>
-</section>
-
-
-<!-- WHAT MAKES ME DIFFERENT -->
-<section id="different">
-  <p class="section-label reveal">What Makes Me Different</p>
-  <div class="different-grid reveal">
-    <div class="different-card">
-      <h3>I understand the math AND the real world.</h3>
-      <p>I can explain why you would check variance against baseline instead of just looking at means. I know when a correlation does not mean causation. I can design a study that actually measures what you care about, not just what is easy to measure. And I can explain technical findings to non-technical people without dumbing it down or losing important details.</p>
-    </div>
-    <div class="different-card">
-      <h3>I have been in the room with everyone.</h3>
-      <p>Federal agencies, school districts, university departments, and state officials. I know how to navigate bureaucracy, work with different stakeholder groups, and deliver what is needed even when requirements keep changing. I have briefed NASA leadership, led professional development for educators as part of NASA's national STEM programs, and coached a cross-disciplinary team of teachers through a new literacy framework as a program lead at Pitt County Schools Early College High School. I have taught middle schoolers, high schoolers, early college students, and adults of all ages at the college level. 
-</p>
-    </div>
-    <div class="different-card">
-      <h3>I care about getting it right.</h3>
-      <p>I am the person who digs into the data to find out why something is not working, asks the questions nobody else thought to ask, and figures out solutions that actually solve the problem instead of just looking good on paper. If there is a gap in my knowledge or skills, I overcome it by actually learning and growing. My mentality has always been to just figure it out.</p>
+    <div class="lanes">
+      <article class="lane reveal">
+        <div class="lane-num">01</div>
+        <div class="lane-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M8.5 11h5M11 8.5v5"/></svg></div>
+        <h3>Research and evaluation</h3>
+        <p>Study design, research instruments, focus groups, interviews, qualitative coding, and mixed-methods reporting for the people who make the call. I served on a federal evaluation team at NASA Glenn and wrote up my own findings.</p>
+        <div class="proof-line">Proof: <b>NASA Glenn</b> · <b>Read-to-Connect</b></div>
+      </article>
+      <article class="lane reveal">
+        <div class="lane-num">02</div>
+        <div class="lane-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div>
+        <h3>Data and statistics</h3>
+        <p>Descriptive and inferential statistics, regression, multivariate analysis, growth tracking and survey analysis. I know why you pick a method and what the result is telling you, because the math underneath it is my degree.</p>
+        <div class="proof-line">Proof: <b>14+ points of growth</b> · <b>4rdle</b></div>
+      </article>
+      <article class="lane reveal">
+        <div class="lane-num">03</div>
+        <div class="lane-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg></div>
+        <h3>Building the tool</h3>
+        <p>Pipelines that pull from public APIs, clean the mess and score what's left. A tested 32-team simulation. Android apps. A multi-model AI agent system with an append-only log. When the tool I need doesn't exist, I write it.</p>
+        <div class="proof-line">Proof: <b>8 shipped projects</b> · <b>Olympus</b></div>
+      </article>
     </div>
   </div>
 </section>
 
-<div class="contact-section">
-  <h2 id="contact">Let's talk about a <em>hard problem.</em></h2>
-  <p>Fallston, MD · Available for remote, hybrid, and local roles · Clearance eligible</p>
-  <div class="contact-links">
-    <a href="https://linkedin.com/in/derek-cappillo-66a445109" class="contact-link primary" target="_blank">LinkedIn</a>
-    <a href="https://github.com/dcappillo" class="contact-link" target="_blank">GitHub</a>
-    <a href="resume.pdf" class="contact-link" target="_blank">Resume</a>
-    <a href="https://drive.google.com/file/d/1vn0qlP-Ur9lddSxz8br_YhUzOo_-wCp7/view?usp=sharing" class="contact-link" target="_blank">Case Study PDF</a>
-    <a href="https://sites.google.com/view/4rdle/home" class="contact-link" target="_blank">4rdle</a>
-    <a href="https://delightful-hummingbird-44c8e8.netlify.app/" target="_blank" class="contact-link">Baltiword (Live Demo)</a>
-<a href="https://luminous-begonia-f68904.netlify.app/" target="_blank" class="contact-link">CapFootball (Live Demo)</a>
-<a href="https://cappillolympus.netlify.app/" target="_blank" class="contact-link">Olympus (Interactive Diagram)</a>
-<a href="https://www.ebay.com/str/capncappysgoods" target="_blank" class="contact-link">eBay Store</a>
+<!-- RESEARCH -->
+<section class="block tight" id="research">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="label reveal">Research and evaluation</p>
+        <h2 class="title reveal">Is it working, and <em>how do we know?</em></h2>
+      </div>
+      <p class="section-intro reveal">That question has followed me from a federal evaluation team to my own classroom. These are the projects where I set a target, measured against it, and reported what happened.</p>
+    </div>
+
+    <article class="case-feature reveal">
+      <div>
+        <p class="kicker">Case study · Pitt County Schools Early College</p>
+        <h3>Read-to-Connect: a literacy framework, run as a formal evaluation</h3>
+        <p>I designed a cross-disciplinary literacy framework and led professional development for a Community of Practice, training teachers across subjects in shared strategies built to work in any classroom. Yes, literacy is in math.</p>
+        <p>I set an 80% target, measured growth with easyCBM, iReady and a custom 1 to 4 rubric across Summary, Connect and Apply, coached the team through implementation, and presented the results to our Network Improvement Community.</p>
+        <div class="tags">
+          <span class="tag">Evaluation design</span><span class="tag">Rubric design</span><span class="tag">Mixed methods</span><span class="tag">PD facilitation</span><span class="tag">Stakeholder reporting</span>
+        </div>
+        <div class="links"><a href="https://drive.google.com/file/d/1vn0qlP-Ur9lddSxz8br_YhUzOo_-wCp7/view?usp=sharing" target="_blank" rel="noopener">Read the full case study (PDF) <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 2h6v6M10 2L3 9"/></svg></a></div>
+      </div>
+      <div class="chart-card" role="img" aria-label="Chart: 40 percent of students on grade level at baseline, a goal of 80 percent, and a result of 100 percent">
+        <p class="chart-title">Students on grade level</p>
+        <div class="bar-row">
+          <div class="bar-meta"><span>Baseline</span><strong>40%</strong></div>
+          <div class="bar-track"><div class="bar-fill base" data-w="40"></div></div>
+        </div>
+        <div class="bar-row">
+          <div class="bar-meta"><span>Goal</span><strong>80%</strong></div>
+          <div class="bar-track"><div class="bar-fill goal" data-w="80"></div></div>
+        </div>
+        <div class="bar-row">
+          <div class="bar-meta"><span>Result</span><strong style="color: var(--green);">100%</strong></div>
+          <div class="bar-track"><div class="bar-fill result" data-w="100"></div></div>
+        </div>
+        <p class="chart-note">Started with 60% of the cohort below grade level. Ended with every student on it.</p>
+      </div>
+    </article>
+
+    <div class="card-grid">
+      <article class="card reveal">
+        <p class="kicker">Federal evaluation · Paragon-TEC at NASA Glenn · 2016</p>
+        <h3>National STEM program evaluation for NASA</h3>
+        <p>I was part of a federal evaluation team assessing NASA's national STEM outreach programs across multiple sites. I designed research instruments, ran focus groups and interviews, applied the Dimensions of Success observation rubric, coded qualitative data in NVivo, supported PhD-level researchers with analysis in SPSS, and wrote findings for quarterly reports to NASA leadership. The job: take messy data from a lot of sources, work out what it means, and explain it to the people who act on it.</p>
+        <div class="tags"><span class="tag">Qualitative research</span><span class="tag">NVivo</span><span class="tag">SPSS</span><span class="tag">Tableau</span><span class="tag">Observation protocols</span></div>
+      </article>
+      <article class="card reveal">
+        <p class="kicker">Curriculum design · 2018 to 2026</p>
+        <h3>NC Math III, built from a list of standards</h3>
+        <p>The course covers algebra II, geometry, trigonometry and statistics at the same time. I was handed a list of standards. No textbook, no resources, no roadmap. I built the whole curriculum, tracked outcome data against state-projected growth every year, and changed instruction based on what the data said. Students reached 95%+ proficiency and averaged 14+ percentile points above projected growth annually since 2020, at a school where 99% of students qualify for free or reduced lunch.</p>
+        <div class="tags"><span class="tag">Curriculum design</span><span class="tag">Outcome tracking</span><span class="tag">Growth data</span><span class="tag">Assessment design</span></div>
+      </article>
+    </div>
   </div>
-</div>
+</section>
+
+<!-- BUILDS -->
+<section class="block tight" id="builds">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="label reveal">Things I've built and shipped</p>
+        <h2 class="title reveal">Built after hours, <em>finished anyway.</em></h2>
+      </div>
+      <p class="section-intro reveal">Nobody assigned any of these. Most started with a question or an annoyance, and every one of them is live on the web or public on GitHub.</p>
+    </div>
+
+    <div class="filters reveal" role="group" aria-label="Filter projects">
+      <button class="filter" data-filter="all" aria-pressed="true">All</button>
+      <button class="filter" data-filter="data" aria-pressed="false">Data and AI</button>
+      <button class="filter" data-filter="apps" aria-pressed="false">Apps</button>
+      <button class="filter" data-filter="games" aria-pressed="false">Games and puzzles</button>
+    </div>
+
+    <div class="builds" id="buildGrid">
+
+      <!-- Olympus -->
+      <article class="card build hero-build reveal" data-cat="data">
+        <div>
+          <div class="build-top"><p class="kicker">AI systems · 2026</p><span class="status">Live diagram</span></div>
+          <h3><a class="tile-link" href="https://cappillolympus.netlify.app/" target="_blank" rel="noopener">Olympus: an AI agent team that has to show its work<svg class="h-arrow" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 2h6v6M10 2L3 9"/></svg></a></h3>
+          <p class="one-liner">My own JARVIS, with one house rule: no evidence, no pass.</p>
+          <p>My personal assistant, Hermes, gets every task first and sorts it by size. Quick questions get a straight answer. Bigger jobs go to Ares, who runs them through twelve specialist "hats" named after Greek gods, each with one job. Every step goes into an append-only log, because the log is the truth. No hat is allowed to check work made on its own engine, and every seat has a backup model.</p>
+          <p>There's a mode that keeps everything on local models on my own machine, and a cheap mode for when the budget says so. Secrets stay masked, private data stays local, and nothing touches drivers or the operating system.</p>
+          <div class="pipeline" aria-label="How a task moves: Hermes, then Ares, then twelve hats, then the log, then Derek">
+            <span>Hermes · takes the task</span><span class="arrow">→</span><span>Ares · runs the job</span><span class="arrow">→</span><span>12 hats · one job each</span><span class="arrow">→</span><span>Log · the truth</span><span class="arrow">→</span><span>Derek · final call</span>
+          </div>
+          <div class="links">
+            <a href="https://cappillolympus.netlify.app/" target="_blank" rel="noopener">Try it <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 2h6v6M10 2L3 9"/></svg></a>
+          </div>
+        </div>
+        <div class="stat-stack">
+          <div class="stat-row"><span class="k">Specialist hats</span><span class="v">12, one job each</span></div>
+          <div class="stat-row"><span class="k">Engine families</span><span class="v">8, backup per seat</span></div>
+          <div class="stat-row"><span class="k">Task tiers</span><span class="v">3, sized before work starts</span></div>
+          <div class="stat-row"><span class="k">House rule</span><span class="v good">No evidence = no pass</span></div>
+        </div>
+      </article>
+
+      <!-- Capjobs -->
+      <article class="card build wide reveal" data-cat="data">
+        <div class="build-top"><p class="kicker">Data pipeline · Python</p><span class="status code">Open source</span></div>
+        <h3><a class="tile-link" href="https://github.com/dcappillo/Capjobs" target="_blank" rel="noopener">Capjobs<svg class="h-arrow" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 2h6v6M10 2L3 9"/></svg></a></h3>
+        <p class="one-liner">A job search, treated as a data problem.</p>
+        <p>Job boards are built to keep you scrolling. I wanted a ranked list. Capjobs pulls listings from the Adzuna and USAJobs APIs, runs four searches per keyword, drops exclusions and duplicates, flags anything that needs an active clearance or depends on a contract award, scores what's left against weighted keywords, and writes one sorted CSV. Its sibling, Capbids, does the same every day for federal contract and grant opportunities on SAM.gov and Grants.gov.</p>
+        <div class="mini-stats"><div><strong>2</strong>public APIs</div><div><strong>4</strong>searches per keyword</div><div><strong>1</strong>ranked, flagged CSV</div></div>
+        <div class="tags"><span class="tag">Python</span><span class="tag">REST APIs</span><span class="tag">Data cleaning</span><span class="tag">Weighted scoring</span></div>
+        <div class="links"><a href="https://github.com/dcappillo/Capjobs" target="_blank" rel="noopener">Code <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 2h6v6M10 2L3 9"/></svg></a></div>
+      </article>
+
+      <!-- 4rdle -->
+      <article class="card build wide reveal" data-cat="data games">
+        <div class="build-top"><p class="kicker">Combinatorics · JavaScript, Python</p><span class="status">Live</span></div>
+        <h3><a class="tile-link" href="https://4rdle.netlify.app/" target="_blank" rel="noopener">4rdle<svg class="h-arrow" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 2h6v6M10 2L3 9"/></svg></a></h3>
+        <p class="one-liner">Which four-word Wordle opener is the best one?</p>
+        <p>It started as a question about my own opener. The browser tool turns every word into a 26-bit mask, builds a compatibility graph and runs the search across Web Workers, one per CPU core in turbo mode. Then a Python optimizer scores openers against the 2,315 Wordle answers. Letter coverage turned out to be a blunt instrument: 1,247 sets tie for the top score. Counting letters that land in the right spot breaks the tie. My own opener ranks 1,172 of 1,247. I play it anyway.</p>
+        <div class="mini-stats"><div><strong>25,456,119</strong>four-word sets</div><div><strong>1,247</strong>tied on coverage</div><div><strong>1,172</strong>my opener's rank</div></div>
+        <div class="tags"><span class="tag">Bitmasks</span><span class="tag">Graph search</span><span class="tag">Web Workers</span><span class="tag">Python</span></div>
+        <div class="links">
+          <a href="https://4rdle.netlify.app/" target="_blank" rel="noopener">Try it <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 2h6v6M10 2L3 9"/></svg></a>
+          <a href="https://github.com/dcappillo/4rdle" target="_blank" rel="noopener">Code and write-up <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 2h6v6M10 2L3 9"/></svg></a>
+        </div>
+      </article>
+
+      <!-- CapFootball -->
+      <article class="card build wide reveal" data-cat="games">
+        <div class="build-top"><p class="kicker">Simulation · JavaScript</p><span class="status">Live</span></div>
+        <h3><a class="tile-link" href="https://capfootballsim.netlify.app/" target="_blank" rel="noopener">CapFootball<svg class="h-arrow" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 2h6v6M10 2L3 9"/></svg></a></h3>
+        <p class="one-liner">A 32-team football GM sim, rebuilt and tested.</p>
+        <p>It started as one file of about 19,000 lines, because that's how these things always start. I split it into 71 source files with a build step and a headless test suite that plays seasons from a fixed seed, so the same league comes out every time and a change that breaks the game fails the build on every push. Then I played it like someone trying to break it, and found $1 contracts, signings that skipped the salary cap, players aging twice a year, and an offseason bug that quietly deleted players. All fixed, along with the crash known around here as Black Monday. A balance test now plays ten seasons and fails if ratings drift.</p>
+        <div class="mini-stats"><div><strong>1 → 71</strong>source files</div><div><strong>10</strong>seasons per balance test</div><div><strong>32</strong>teams</div></div>
+        <div class="tags"><span class="tag">JavaScript</span><span class="tag">Automated testing</span><span class="tag">CI</span><span class="tag">Systems design</span></div>
+        <div class="links">
+          <a href="https://capfootballsim.netlify.app/" target="_blank" rel="noopener">Play it <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 2h6v6M10 2L3 9"/></svg></a>
+          <a href="https://github.com/dcappillo/Dcap-Football" target="_blank" rel="noopener">Code <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 2h6v6M10 2L3 9"/></svg></a>
+        </div>
+      </article>
+
+      <!-- Fantasy Draft -->
+      <article class="card build wide reveal" data-cat="data">
+        <div class="build-top"><p class="kicker">Analytics tool · JavaScript</p><span class="status">Live</span></div>
+        <h3><a class="tile-link" href="https://fantasydraftcompanion.netlify.app/" target="_blank" rel="noopener">Fantasy Draft Companion<svg class="h-arrow" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 2h6v6M10 2L3 9"/></svg></a></h3>
+        <p class="one-liner">Consensus rankings, scored the way my league scores.</p>
+        <p>I wanted a draft board built on more than one site's opinion. It averages projections from ESPN, Yahoo and FantasyPros (plus Razzball for defensive players), re-scores them with your league's own settings, and adjusts for positional scarcity, dynasty age and team needs. Then it runs the snake draft with you, undo button included. It all runs in one file in the browser, with no server and nothing sent anywhere.</p>
+        <div class="mini-stats"><div><strong>4</strong>projection sources</div><div><strong>3</strong>draft adjustments</div><div><strong>0</strong>network calls</div></div>
+        <div class="tags"><span class="tag">Data blending</span><span class="tag">Weighted models</span><span class="tag">JavaScript</span></div>
+        <div class="links"><a href="https://fantasydraftcompanion.netlify.app/" target="_blank" rel="noopener">Try it <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 2h6v6M10 2L3 9"/></svg></a></div>
+      </article>
+
+      <!-- Cap Tunes -->
+      <article class="card build reveal" data-cat="apps">
+        <div class="build-top"><p class="kicker">Android · Kotlin</p><span class="status code">Open source</span></div>
+        <h3><a class="tile-link" href="https://github.com/dcappillo/CapTunes" target="_blank" rel="noopener">Cap Tunes<svg class="h-arrow" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 2h6v6M10 2L3 9"/></svg></a></h3>
+        <p class="one-liner">A streaming-style player for music I own.</p>
+        <p>Plays songs from the phone or a self-hosted Navidrome server. Smart mixes learn from what you finish, skip and dislike, lyrics sync line by line, and a yearly Wrapped comes from listening history kept on the phone. Sign-in tokens are encrypted with the Android Keystore. No accounts, analytics or ads.</p>
+        <div class="tags"><span class="tag">Kotlin</span><span class="tag">Jetpack Compose</span><span class="tag">Media3</span></div>
+        <div class="links"><a href="https://github.com/dcappillo/CapTunes" target="_blank" rel="noopener">Code <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 2h6v6M10 2L3 9"/></svg></a></div>
+      </article>
+
+      <!-- Cap Flix -->
+      <article class="card build reveal" data-cat="apps">
+        <div class="build-top"><p class="kicker">Android · Kotlin</p><span class="status code">Open source</span></div>
+        <h3><a class="tile-link" href="https://github.com/dcappillo/cap-flix" target="_blank" rel="noopener">Cap Flix<svg class="h-arrow" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 2h6v6M10 2L3 9"/></svg></a></h3>
+        <p class="one-liner">A streaming app for movies I own.</p>
+        <p>An Android client for a personal Jellyfin server, reached privately over Tailscale, with libVLC handling playback. Skip Intro and picture-in-picture included, because a home server should feel like the real thing.</p>
+        <div class="tags"><span class="tag">Kotlin</span><span class="tag">Jellyfin</span><span class="tag">libVLC</span><span class="tag">Tailscale</span></div>
+        <div class="links"><a href="https://github.com/dcappillo/cap-flix" target="_blank" rel="noopener">Code <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 2h6v6M10 2L3 9"/></svg></a></div>
+      </article>
+
+      <!-- Baltiword -->
+      <article class="card build reveal" data-cat="games">
+        <div class="build-top"><p class="kicker">Daily word game · React</p><span class="status">Live</span></div>
+        <h3><a class="tile-link" href="https://baltiword.netlify.app/" target="_blank" rel="noopener">Baltiword<svg class="h-arrow" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 2h6v6M10 2L3 9"/></svg></a></h3>
+        <p class="one-liner">A daily word game raised on Old Bay.</p>
+        <p>A daily puzzle where every answer is Baltimore: neighborhoods, landmarks, food and sports. The date picks the puzzle, so everyone gets the same word with no server. Guesses check against a 19,000-word dictionary, with hints, a colorblind mode, and a tip jar in place of ads.</p>
+        <div class="tags"><span class="tag">React</span><span class="tag">Vite</span><span class="tag">Product design</span></div>
+        <div class="links">
+          <a href="https://baltiword.netlify.app/" target="_blank" rel="noopener">Play it <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 2h6v6M10 2L3 9"/></svg></a>
+          <a href="https://github.com/dcappillo/Baltiword" target="_blank" rel="noopener">Repo <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 2h6v6M10 2L3 9"/></svg></a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- HOW I WORK -->
+<section class="block tight" id="how">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="label reveal">How I work</p>
+        <h2 class="title reveal">Curious first. <em>Then thorough.</em></h2>
+      </div>
+      <p class="section-intro reveal">A few stories that say more about how I'd handle your problem than a skills list can.</p>
+    </div>
+    <div class="work-notes">
+      <article class="note reveal">
+        <h3>I want to know why a number came out the way it did.</h3>
+        <p>North Carolina rates teachers with a value-added system, and I couldn't see how it reached my effectiveness scores. So I worked out how it was scoring them. It was comparing my outcomes with one group of students to my outcomes with a different group of students. That instinct, plus a pure mathematics degree, is what I bring to any dataset.</p>
+      </article>
+      <article class="note reveal">
+        <h3>I check the evidence before I blame the suspect.</h3>
+        <p>The first day my AI agent pipeline ran with too much permission, my PC kept crashing. Over and over. I was sure the agent had decided to rewrite my drivers. The logs pointed somewhere else: a bad stick of RAM. I apologized to the agent. Olympus keeps a log of everything now.</p>
+      </article>
+      <article class="note reveal">
+        <h3>Most of what I've built started with nothing.</h3>
+        <p>A math course from a list of standards. A literacy framework from a blank rubric. A 32-team simulation from a 19,000-line file. "I don't know how to do that yet" is where most of my projects start, and they get finished.</p>
+      </article>
+      <article class="note reveal">
+        <h3>I explain it to the people who have to act on it.</h3>
+        <p>I've written findings for NASA leadership, run professional development for teachers across subjects, and written a README for every public repo I own. Fifteen years of teaching math to people who didn't ask to learn it will make you good at explaining things. That turns out to be useful everywhere.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="block tight" id="experience">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="label reveal">Experience and education</p>
+        <h2 class="title reveal">Fifteen years, <em>four letterheads.</em></h2>
+      </div>
+      <p class="section-intro reveal">Federal program evaluation, college mathematics, early college, and middle school. Same core work in each: measure what's happening, figure out why, and make it better.</p>
+    </div>
+
+    <div class="xp-grid">
+      <div class="timeline">
+        <div class="role reveal">
+          <p class="role-when">Mar 2026 to present</p>
+          <h3>8th Grade Mathematics Teacher</h3>
+          <p class="org">Edgewood Middle School, Harford County Public Schools, MD</p>
+          <ul><li>Teaching 8th grade mathematics.</li></ul>
+        </div>
+        <div class="role reveal">
+          <p class="role-when">Aug 2018 to Feb 2026</p>
+          <h3>Early College Mathematics Teacher</h3>
+          <p class="org">Pitt County Schools Early College High School, Winterville, NC</p>
+          <ul>
+            <li>Built the NC Math III curriculum from a standards list. 95%+ proficiency and 14+ percentile points above projected growth annually since 2020.</li>
+            <li>Designed and evaluated the Read-to-Connect framework: 60% below grade level to 100% on grade level, against an 80% goal.</li>
+            <li>Led professional development for a cross-disciplinary Community of Practice and presented results to the Network Improvement Community.</li>
+            <li>Part of a Title I Distinguished school with an "A" rating.</li>
+            <li>AVID teacher since 2018. Mentored early college students on their college and career plans.</li>
+          </ul>
+        </div>
+        <div class="role reveal">
+          <p class="role-when">May 2016 to Dec 2016</p>
+          <h3>Senior Project Coordinator, Federal STEM Program Evaluation</h3>
+          <p class="org">Paragon-TEC, at NASA Glenn Research Center, Cleveland, OH</p>
+          <ul>
+            <li>Served on a federal evaluation team assessing NASA's national STEM outreach programs across multiple sites.</li>
+            <li>Designed instruments, ran focus groups and interviews, applied the Dimensions of Success rubric, and coded in NVivo.</li>
+            <li>Supported PhD-level researchers in SPSS and wrote findings for quarterly reports to NASA leadership.</li>
+          </ul>
+        </div>
+        <div class="role reveal">
+          <p class="role-when">Aug 2011 to May 2018</p>
+          <h3>Adjunct Mathematics Faculty</h3>
+          <p class="org">Kent State University at Stark and Stark State College, North Canton, OH</p>
+          <ul>
+            <li>About 20 credit hours a semester across both schools.</li>
+            <li>Nominated for the Distinguished Teaching Award, Fall 2017.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="side-stack">
+        <div class="panel reveal">
+          <h3>Education</h3>
+          <div class="edu">
+            <strong>M.Ed., Evaluation and Measurement</strong>
+            <span>Kent State University · 2017</span>
+            <p>Research design, statistics, measurement, and program evaluation.</p>
+          </div>
+          <div class="edu">
+            <strong>B.A., Pure Mathematics</strong>
+            <span>Kent State University · 2011</span>
+            <p>Real Analysis, Linear Algebra, Theory of Matrices, Modern Abstract Algebra, Topology, Game Theory, Mathematical Theory of Interest, Calculus I to III.</p>
+          </div>
+        </div>
+        <div class="panel reveal">
+          <h3>Credentials</h3>
+          <ul class="plain-list">
+            <li>Maryland Professional Teaching Certificate</li>
+            <li>North Carolina Professional Educator License</li>
+            <li>AP Pre-Calculus certified (College Board)</li>
+            <li>U.S. citizen, eligible to obtain a Secret or Public Trust clearance</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TOOLKIT -->
+<section class="block tight" id="toolkit">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="label reveal">Toolkit</p>
+        <h2 class="title reveal">What I reach for.</h2>
+      </div>
+      <p class="section-intro reveal">The methods came from a math degree and a master's in measurement. The software came from using it, over and over, until it stopped being new.</p>
+    </div>
+    <div class="toolkit">
+      <div class="tool-group reveal">
+        <h3>Software and languages</h3>
+        <div class="tags">
+          <span class="tag">Python</span><span class="tag">SPSS</span><span class="tag">Excel</span><span class="tag">Tableau</span><span class="tag">NVivo</span><span class="tag">R</span><span class="tag">SAS</span><span class="tag">SQL (project work)</span><span class="tag">JavaScript</span><span class="tag">Kotlin</span><span class="tag">HTML and CSS</span><span class="tag">Git and GitHub</span>
+        </div>
+      </div>
+      <div class="tool-group reveal">
+        <h3>Quantitative methods</h3>
+        <div class="tags">
+          <span class="tag">Descriptive statistics</span><span class="tag">Inferential statistics</span><span class="tag">Regression</span><span class="tag">Multivariate analysis</span><span class="tag">Trend analysis</span><span class="tag">Growth tracking</span><span class="tag">Survey analysis</span><span class="tag">Performance metrics</span>
+        </div>
+      </div>
+      <div class="tool-group reveal">
+        <h3>Research and evaluation</h3>
+        <div class="tags">
+          <span class="tag">Mixed methods</span><span class="tag">Program evaluation</span><span class="tag">Instrument and survey design</span><span class="tag">Focus groups</span><span class="tag">Interviews</span><span class="tag">Qualitative coding</span><span class="tag">Observation protocols</span><span class="tag">Assessment design</span>
+        </div>
+      </div>
+      <div class="tool-group reveal">
+        <h3>Data engineering</h3>
+        <div class="tags">
+          <span class="tag">REST API collection</span><span class="tag">Cleaning and deduplication</span><span class="tag">Rule-based flagging</span><span class="tag">Weighted scoring</span><span class="tag">CSV pipelines</span><span class="tag">Automated tests</span><span class="tag">CI</span>
+        </div>
+      </div>
+      <div class="tool-group reveal">
+        <h3>AI and local models</h3>
+        <div class="tags">
+          <span class="tag">Multi-model agent workflows</span><span class="tag">Ollama</span><span class="tag">Stable Diffusion</span><span class="tag">Evidence logging</span><span class="tag">Model fallbacks</span>
+        </div>
+      </div>
+      <div class="tool-group reveal">
+        <h3>Communication</h3>
+        <div class="tags">
+          <span class="tag">Curriculum design</span><span class="tag">PD facilitation</span><span class="tag">Technical writing</span><span class="tag">Stakeholder reporting</span><span class="tag">Data storytelling</span><span class="tag">Mentoring</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OFF THE CLOCK -->
+<section class="block tight" id="bench">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="label reveal">Off the clock</p>
+        <h2 class="title reveal">I also <em>solder.</em></h2>
+      </div>
+      <p class="section-intro reveal">Hardware projects from before AI could walk anyone through them, plus one small business. Same habit every time: open it up, figure out how it works, make it do something new.</p>
+    </div>
+    <div class="bench">
+      <div class="bench-item reveal"><div class="emoji" aria-hidden="true">🎮</div><h3>Raspberry Pi Gameboy</h3><p>A Raspberry Pi 2 inside an original 1989 Gameboy case. Soldered the wiring, coded the buttons to the pins, swapped in a modern backlit screen, and got it running as a working emulator. No tutorial.</p></div>
+      <div class="bench-item reveal"><div class="emoji" aria-hidden="true">🕹️</div><h3>Microcontrollers</h3><p>Programmed an Arduino into a working arcade joystick gamepad, and built smart-home devices on ESP32 boards, a capable little chip for about four dollars.</p></div>
+      <div class="bench-item reveal"><div class="emoji" aria-hidden="true">⚡</div><h3>Salvaged power</h3><p>Charged salvaged lithium batteries with solar panels pulled from dollar-store lights, and built custom charging modules on TP4056 boards.</p></div>
+      <div class="bench-item reveal"><div class="emoji" aria-hidden="true">🔧</div><h3>Console repair</h3><p>Diagnosed, repaired and resold game consoles. A lot of console failures are boring and fixable if you're willing to open the thing up.</p></div>
+      <div class="bench-item reveal"><div class="emoji" aria-hidden="true">🏈</div><h3>Roster validator</h3><p>A companion tool for CapFootball that checks player names against the live Sleeper API before roster and draft data loads into the game, so bad matches get caught early.</p></div>
+      <div class="bench-item reveal"><div class="emoji" aria-hidden="true">📦</div><h3>Cap'n Cappy's Goods</h3><p>An eBay store I built and run solo: $5,700+ in sales in the first 90 days, 280 items sold, 100% positive feedback. <a href="https://www.ebay.com/str/capncappysgoods" target="_blank" rel="noopener">Visit the store</a>.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="glow three"></div>
+  <div class="wrap contact-inner">
+    <p class="label reveal">Contact</p>
+    <h2 class="reveal">Let's talk about a <em>hard problem.</em></h2>
+    <p class="reveal">If your team has a question nobody has had time to answer, or a process that's begging for a tool, I'd like to hear about it. LinkedIn is the fastest way to reach me.</p>
+    <div class="cta-row reveal">
+      <a href="https://www.linkedin.com/in/derek-cappillo-66a445109" class="btn primary" target="_blank" rel="noopener">Message me on LinkedIn</a>
+      <a href="resume.pdf" class="btn" target="_blank" rel="noopener">Resume (PDF)</a>
+      <a href="https://github.com/dcappillo" class="btn" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <div class="facts reveal">
+      <span class="chip">Fallston, MD</span>
+      <span class="chip">Remote, hybrid, or on-site in the Baltimore and Aberdeen area</span>
+      <span class="chip">Clearance eligible</span>
+    </div>
+  </div>
+</section>
+
+</main>
 
 <footer>
-  <p>Derek Cappillo · Fallston, MD · 2026</p>
-  <p class="footer-note">Built with ClaudeAI, Coffee, and ADHD Hyperfocus.</p>
+  <div class="wrap foot">
+    <span>© 2026 Derek Cappillo · Fallston, MD</span>
+    <span>Built with coffee and hyperfocus.</span>
+  </div>
 </footer>
 
 <script>
-  const reveals = document.querySelectorAll('.reveal');
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach((entry, i) => {
-      if (entry.isIntersecting) {
-        setTimeout(() => entry.target.classList.add('visible'), i * 80);
-        observer.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.1 });
-  reveals.forEach(el => observer.observe(el));
-</script>
+(function () {
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  // Nav background and mobile menu
+  var nav = document.getElementById('nav');
+  var menuBtn = document.getElementById('menuBtn');
+  var navLinks = document.getElementById('navLinks');
+  function onScroll() { nav.classList.toggle('scrolled', window.scrollY > 20); }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+  function closeMenu() {
+    navLinks.classList.remove('open'); nav.classList.remove('menu-open');
+    menuBtn.setAttribute('aria-expanded', 'false'); menuBtn.setAttribute('aria-label', 'Open menu');
+  }
+  menuBtn.addEventListener('click', function () {
+    var open = navLinks.classList.toggle('open');
+    nav.classList.toggle('menu-open', open);
+    menuBtn.setAttribute('aria-expanded', String(open));
+    menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  });
+  navLinks.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', closeMenu); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeMenu(); });
+
+  // Active section in nav
+  var sectionIds = ['research', 'builds', 'how', 'experience', 'contact'];
+  var linkFor = {};
+  sectionIds.forEach(function (id) { linkFor[id] = navLinks.querySelector('a[href="#' + id + '"]'); });
+  if ('IntersectionObserver' in window) {
+    var spy = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) {
+          Object.keys(linkFor).forEach(function (k) { if (linkFor[k]) linkFor[k].classList.remove('active'); });
+          if (linkFor[e.target.id]) linkFor[e.target.id].classList.add('active');
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sectionIds.forEach(function (id) { var el = document.getElementById(id); if (el) spy.observe(el); });
+  }
+
+  // Count-up numbers
+  function countUp(el) {
+    var to = parseInt(el.getAttribute('data-count'), 10);
+    if (reduce || !to) { el.textContent = to.toLocaleString('en-US'); return; }
+    var dur = to > 100000 ? 1800 : 1200, start = null;
+    function step(t) {
+      if (!start) start = t;
+      var p = Math.min((t - start) / dur, 1);
+      var eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.round(to * eased).toLocaleString('en-US');
+      if (p < 1) requestAnimationFrame(step);
+    }
+    el.textContent = '0';
+    requestAnimationFrame(step);
+  }
+
+  // Reveal on scroll, plus bars and counters
+  var reveals = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window) || reduce) {
+    reveals.forEach(function (el) { el.classList.add('visible'); });
+    document.querySelectorAll('.bar-fill').forEach(function (b) { b.style.width = b.getAttribute('data-w') + '%'; });
+  } else {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        var el = entry.target;
+        var idx = Array.prototype.indexOf.call(el.parentNode.children, el);
+        setTimeout(function () { el.classList.add('visible'); }, Math.min(idx, 6) * 70);
+        el.querySelectorAll('[data-count]').forEach(countUp);
+        el.querySelectorAll('.bar-fill').forEach(function (b, i) {
+          setTimeout(function () { b.style.width = b.getAttribute('data-w') + '%'; }, 300 + i * 250);
+        });
+        io.unobserve(el);
+      });
+    }, { threshold: 0.12 });
+    reveals.forEach(function (el) { io.observe(el); });
+  }
+
+  // Project filters
+  var filters = document.querySelectorAll('.filter');
+  var builds = document.querySelectorAll('#buildGrid .build');
+  filters.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var f = btn.getAttribute('data-filter');
+      filters.forEach(function (b) { b.setAttribute('aria-pressed', String(b === btn)); });
+      builds.forEach(function (card) {
+        var cats = card.getAttribute('data-cat').split(' ');
+        var show = f === 'all' || cats.indexOf(f) !== -1;
+        card.classList.toggle('is-hidden', !show);
+        if (show) card.classList.add('visible');
+      });
+    });
+  });
+
+  // Terminal
+  var term = document.getElementById('term');
+  var lines = [
+    [['p', '$ '], ['k', 'find-candidate --math --evaluation --ships-code']],
+    [['m', '  scanning 15 years of experience...']],
+    [['ok', '  ✓ '], ['', 'pure mathematics         '], ['m', 'B.A., Kent State']],
+    [['ok', '  ✓ '], ['', 'evaluation + measurement '], ['m', 'M.Ed., Kent State']],
+    [['ok', '  ✓ '], ['', 'federal program eval     '], ['m', 'NASA Glenn, 2016']],
+    [['ok', '  ✓ '], ['', 'outcomes on the record   '], ['m', '14+ pts above growth']],
+    [['ok', '  ✓ '], ['', 'ships working software   '], ['m', '8 shipped projects']],
+    [['ok', '  ✓ '], ['', 'clearance                '], ['m', 'eligible to obtain']],
+    [['', '']],
+    [['hl', '1 match found. '], ['k', 'Somehow still available.']]
+  ];
+  function span(cls, text) { var s = document.createElement('span'); if (cls) s.className = cls; s.textContent = text; return s; }
+  var cursor = document.createElement('span'); cursor.className = 'cursor';
+  term.textContent = '';
+  if (reduce) {
+    lines.forEach(function (parts) { parts.forEach(function (p) { term.appendChild(span(p[0], p[1])); }); term.appendChild(document.createTextNode('\n')); });
+    term.appendChild(cursor);
+    return;
+  }
+  var li = 0, pi = 0, ci = 0, current = null;
+  function tick() {
+    if (li >= lines.length) { term.appendChild(cursor); return; }
+    var parts = lines[li];
+    if (pi >= parts.length) {
+      term.appendChild(document.createTextNode('\n'));
+      li++; pi = 0; ci = 0; current = null;
+      return setTimeout(tick, li === 1 ? 380 : li === 2 ? 650 : 140);
+    }
+    var part = parts[pi];
+    if (!current) { current = span(part[0], ''); term.appendChild(current); }
+    if (li === 0 && ci < part[1].length) {
+      current.textContent += part[1].charAt(ci++);
+      term.appendChild(cursor);
+      return setTimeout(tick, 28 + Math.random() * 40);
+    }
+    current.textContent = part[1];
+    pi++; ci = 0; current = null;
+    setTimeout(tick, li === 0 ? 0 : 10);
+  }
+  term.appendChild(cursor);
+  setTimeout(tick, 700);
+})();
+</script>
 </body>
 </html>
